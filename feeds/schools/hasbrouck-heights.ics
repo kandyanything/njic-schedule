@@ -363,15 +363,6 @@ SUMMARY:Hasbrouck Heights vs Weehawken (Freshman Girls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2644:7455373@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260908T161500
-DTEND;TZID=America/New_York:20260908T181500
-SUMMARY:Hasbrouck Heights vs Palisades Park (Varsity Girls Girls Volleyba
- ll)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2644:7440009@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260908T161500
@@ -390,12 +381,13 @@ SUMMARY:Hasbrouck Heights vs Ridgefield Memorial (Junior Varsity Boys Boy
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2644:7610933@njicathletics
+UID:ds:2644:7455373@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260909T161500
-DTEND;TZID=America/New_York:20260909T181500
-SUMMARY:Hasbrouck Heights vs Mary Help (Varsity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
+DTSTART;TZID=America/New_York:20260908T161500
+DTEND;TZID=America/New_York:20260908T181500
+SUMMARY:Hasbrouck Heights vs Palisades Park (Varsity Girls Girls Volleyba
+ ll)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2644:7454977@njicathletics
@@ -413,6 +405,14 @@ DTEND;TZID=America/New_York:20260909T181500
 SUMMARY:Hasbrouck Heights vs Palisades Park (Varsity Girls Girls Volleyba
  ll)
 DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2644:7610933@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260909T161500
+DTEND;TZID=America/New_York:20260909T181500
+SUMMARY:Hasbrouck Heights vs Mary Help (Varsity Girls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2717:7610933@njicathletics
@@ -524,20 +524,20 @@ SUMMARY:Hasbrouck Heights at Saddle Brook (Varsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2644:7553168@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260912T113000
-DTEND;TZID=America/New_York:20260912T133000
-SUMMARY:Hasbrouck Heights vs TBD (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2644:7552377@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260912T113000
 DTEND;TZID=America/New_York:20260912T133000
 SUMMARY:Hasbrouck Heights vs TBD (Varsity Boys Boys Cross Country)
 DESCRIPTION:Varsity Boys Boys Cross Country - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2644:7553168@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260912T113000
+DTEND;TZID=America/New_York:20260912T133000
+SUMMARY:Hasbrouck Heights vs TBD (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2644:7452389@njicathletics
@@ -907,6 +907,14 @@ SUMMARY:Becton at Hasbrouck Heights (Varsity Girls Girls Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2644:7455442@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T161500
+DTEND;TZID=America/New_York:20260923T181500
+SUMMARY:Hasbrouck Heights vs Becton (Varsity Girls Girls Volleyball)
+DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2644:7455128@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T161500
@@ -930,14 +938,6 @@ DTEND;TZID=America/New_York:20260923T181500
 SUMMARY:Hasbrouck Heights vs New Milford (Junior Varsity Girls Girls Tenn
  is)
 DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2644:7455442@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T161500
-DTEND;TZID=America/New_York:20260923T181500
-SUMMARY:Hasbrouck Heights vs Becton (Varsity Girls Girls Volleyball)
-DESCRIPTION:Varsity Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2644:7553160@njicathletics
@@ -1113,7 +1113,7 @@ SUMMARY:Hasbrouck Heights at Passaic Valley High School (Junior Varsity B
 DESCRIPTION:Junior Varsity Boys Football - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2644:7579501@njicathletics
+UID:ds:2644:7510063@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T161500
 DTEND;TZID=America/New_York:20260928T181500
@@ -2051,6 +2051,22 @@ SUMMARY:Hasbrouck Heights vs TBD (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2648:7828083@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261202T153000
+DTEND;TZID=America/New_York:20261202T173000
+SUMMARY:Becton at Hasbrouck Heights (Varsity Coed Coed Swimming)
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2644:7828083@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261202T161500
+DTEND;TZID=America/New_York:20261202T181500
+SUMMARY:Hasbrouck Heights vs Becton (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2644:7687123@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T160000
@@ -2257,6 +2273,14 @@ DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T210000
 SUMMARY:Hasbrouck Heights vs New Milford (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2644:7828096@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T153000
+DTEND;TZID=America/New_York:20261217T173000
+SUMMARY:Hasbrouck Heights at Secaucus (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:38258:7828096@njicathletics
@@ -2474,7 +2498,7 @@ SUMMARY:Hasbrouck Heights at Wood-Ridge (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2621:7787848@njicathletics
+UID:ds:2621:7763163@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T090000
 DTEND;TZID=America/New_York:20261229T110000
@@ -2796,7 +2820,7 @@ SUMMARY:Secaucus vs Hasbrouck Heights (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2541:7651137@njicathletics
+UID:ds:2541:7788494@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T160000
 DTEND;TZID=America/New_York:20270113T180000
@@ -2959,7 +2983,7 @@ SUMMARY:Hasbrouck Heights at North Arlington (Varsity Coed Coed Bowling)
 DESCRIPTION:Varsity Coed Coed Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2763:7687165@njicathletics
+UID:ds:2763:7788766@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T160000
 DTEND;TZID=America/New_York:20270119T180000

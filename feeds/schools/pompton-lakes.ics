@@ -617,20 +617,20 @@ SUMMARY:Pompton Lakes vs Wayne Hills High School (Varsity Girls Field Hoc
 DESCRIPTION:Varsity Girls Field Hockey - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2626:7452341@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260916T160000
-DTEND;TZID=America/New_York:20260916T180000
-SUMMARY:Glen Rock vs Pompton Lakes (Junior Varsity Girls Girls Tennis)
-DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2626:7450182@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260916T160000
 DTEND;TZID=America/New_York:20260916T180000
 SUMMARY:Glen Rock vs Pompton Lakes (Junior Varsity Boys Boys Soccer)
 DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2626:7452341@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260916T160000
+DTEND;TZID=America/New_York:20260916T180000
+SUMMARY:Glen Rock vs Pompton Lakes (Junior Varsity Girls Girls Tennis)
+DESCRIPTION:Junior Varsity Girls Girls Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7601792@njicathletics
@@ -2196,7 +2196,7 @@ SUMMARY:Hawthorne vs Pompton Lakes (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2758:7456234@njicathletics
+UID:ds:2758:7787538@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T163000
 DTEND;TZID=America/New_York:20261218T183000
@@ -2318,7 +2318,15 @@ SUMMARY:Butler at Pompton Lakes (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2758:7787754@njicathletics
+UID:ds:2815:7828346@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T210000
+SUMMARY:Pompton Lakes at TBA NJ (Varsity Boys Boys Ice Hockey)
+DESCRIPTION:Varsity Boys Boys Ice Hockey - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2758:7452941@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T170000
 DTEND;TZID=America/New_York:20261222T190000
@@ -2773,7 +2781,7 @@ SUMMARY:Hawthorne at Pompton Lakes (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2554:7456283@njicathletics
+UID:ds:2554:7788683@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T180000
 DTEND;TZID=America/New_York:20270115T200000
@@ -2994,7 +3002,7 @@ SUMMARY:Elmwood Park vs Pompton Lakes (Junior Varsity Boys Boys Basketbal
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2815:7789006@njicathletics
+UID:ds:2815:7456768@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T173000
 DTEND;TZID=America/New_York:20270122T193000
@@ -3012,7 +3020,7 @@ SUMMARY:Elmwood Park at Pompton Lakes (Junior Varsity Girls Girls Basketb
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2815:7456290@njicathletics
+UID:ds:2815:7789031@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T180000
 DTEND;TZID=America/New_York:20270122T200000
@@ -3103,7 +3111,7 @@ SUMMARY:Pompton Lakes vs Kinnelon High School (Junior Varsity Boys Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2554:7452950@njicathletics
+UID:ds:2554:7789199@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T170000
 DTEND;TZID=America/New_York:20270126T190000
@@ -3835,14 +3843,6 @@ SUMMARY:Pompton Lakes at Emerson (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2626:7691871@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270402T122300
-DTEND;TZID=America/New_York:20270402T142300
-SUMMARY:Glen Rock at Pompton Lakes (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 12:23 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2626:7691872@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270402T122300
@@ -3851,12 +3851,28 @@ SUMMARY:Glen Rock at Pompton Lakes (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Away - 12:23 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2626:7790587@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270402T122300
+DTEND;TZID=America/New_York:20270402T142300
+SUMMARY:Glen Rock at Pompton Lakes (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 12:23 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2602:7572863@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270402T161500
 DTEND;TZID=America/New_York:20270402T181500
 SUMMARY:Eastern Christian at Pompton Lakes (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2626:7691871@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270402T163000
+DTEND;TZID=America/New_York:20270402T183000
+SUMMARY:Glen Rock at Pompton Lakes (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2815:7605222@njicathletics

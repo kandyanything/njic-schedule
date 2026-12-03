@@ -1123,7 +1123,7 @@ SUMMARY:Lodi at Ridgefield Memorial (Junior Varsity Girls Girls Soccer)
 DESCRIPTION:Junior Varsity Girls Girls Soccer - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7482062@njicathletics
+UID:ds:2831:7555540@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261003T100000
 DTEND;TZID=America/New_York:20261003T120000
@@ -1182,20 +1182,20 @@ SUMMARY:Palisades Park at Ridgefield Memorial (Varsity Girls Girls Volley
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7476301@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261006T143000
-DTEND;TZID=America/New_York:20261006T163000
-SUMMARY:Ridgefield Memorial at NJIC (Varsity Boys Boys Cross Country)
-DESCRIPTION:Varsity Boys Boys Cross Country - Away - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2831:7476305@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T143000
 DTEND;TZID=America/New_York:20261006T163000
 SUMMARY:Ridgefield Memorial at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7476301@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261006T143000
+DTEND;TZID=America/New_York:20261006T163000
+SUMMARY:Ridgefield Memorial at NJIC (Varsity Boys Boys Cross Country)
+DESCRIPTION:Varsity Boys Boys Cross Country - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2831:7672148@njicathletics
@@ -1437,15 +1437,6 @@ SUMMARY:Midland Park at Ridgefield Memorial (Middle School Coed Coed Cros
 DESCRIPTION:Middle School Coed Coed Cross Country - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7482001@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261015T180000
-DTEND;TZID=America/New_York:20261015T200000
-SUMMARY:Ridgefield Memorial vs Bergenfield High School (Varsity Boys Foot
- ball)
-DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2831:7416842@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261015T180000
@@ -1453,6 +1444,15 @@ DTEND;TZID=America/New_York:20261015T200000
 SUMMARY:Ridgefield Memorial at Cliffside Park High School (Varsity Boys F
  ootball)
 DESCRIPTION:Varsity Boys Football - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7482001@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261015T180000
+DTEND;TZID=America/New_York:20261015T200000
+SUMMARY:Ridgefield Memorial vs Bergenfield High School (Varsity Boys Foot
+ ball)
+DESCRIPTION:Varsity Boys Football - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2815:7633746@njicathletics
@@ -1480,20 +1480,20 @@ SUMMARY:Garfield at Ridgefield Memorial (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7690569@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261017T120000
-DTEND;TZID=America/New_York:20261017T140000
-SUMMARY:Ridgefield Memorial at TBA NJ (Varsity Boys Boys Cross Country)
-DESCRIPTION:Varsity Boys Boys Cross Country - Away - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2831:7690570@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261017T120000
 DTEND;TZID=America/New_York:20261017T140000
 SUMMARY:Ridgefield Memorial at TBA NJ (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7690569@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261017T120000
+DTEND;TZID=America/New_York:20261017T140000
+SUMMARY:Ridgefield Memorial at TBA NJ (Varsity Boys Boys Cross Country)
+DESCRIPTION:Varsity Boys Boys Cross Country - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2831:7689367@njicathletics
@@ -1700,14 +1700,6 @@ SUMMARY:Hawthorne Christian vs Ridgefield Memorial (Varsity Boys Boys Soc
 DESCRIPTION:Varsity Boys Boys Soccer - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7455189@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261022T161500
-DTEND;TZID=America/New_York:20261022T181500
-SUMMARY:Ridgefield Memorial vs Saddle Brook (Varsity Girls Girls Tennis)
-DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2831:7455019@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261022T161500
@@ -1715,6 +1707,14 @@ DTEND;TZID=America/New_York:20261022T181500
 SUMMARY:Ridgefield Memorial at Hawthorne Christian (Varsity Girls Girls S
  occer)
 DESCRIPTION:Varsity Girls Girls Soccer - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7455189@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261022T161500
+DTEND;TZID=America/New_York:20261022T181500
+SUMMARY:Ridgefield Memorial vs Saddle Brook (Varsity Girls Girls Tennis)
+DESCRIPTION:Varsity Girls Girls Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2643:7448953@njicathletics
@@ -1842,20 +1842,20 @@ SUMMARY:Glen Rock at Ridgefield Memorial (Varsity Girls Girls Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7690213@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261031T090000
-DTEND;TZID=America/New_York:20261031T110000
-SUMMARY:Ridgefield Memorial at TBA NJ (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2831:7690206@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261031T090000
 DTEND;TZID=America/New_York:20261031T110000
 SUMMARY:Ridgefield Memorial at TBA NJ (Varsity Boys Boys Cross Country)
 DESCRIPTION:Varsity Boys Boys Cross Country - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7690213@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261031T090000
+DTEND;TZID=America/New_York:20261031T110000
+SUMMARY:Ridgefield Memorial at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2609:7479488@njicathletics
@@ -1990,7 +1990,7 @@ SUMMARY:Ridgefield Memorial vs Ridgefield Memorial (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7787200@njicathletics
+UID:ds:2831:7477073@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T174500
 DTEND;TZID=America/New_York:20261211T194500
@@ -2025,20 +2025,20 @@ SUMMARY:Hasbrouck Heights at Ridgefield Memorial (Junior Varsity Boys Boy
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2841:7477032@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261214T160000
+DTEND;TZID=America/New_York:20261214T180000
+SUMMARY:Rutherford vs Ridgefield Memorial (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2841:7769674@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T160000
 DTEND;TZID=America/New_York:20261214T180000
 SUMMARY:Rutherford at Ridgefield Memorial (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2841:7787295@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T160000
-DTEND;TZID=America/New_York:20261214T180000
-SUMMARY:Rutherford vs Ridgefield Memorial (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2841:7724114@njicathletics
@@ -2109,7 +2109,7 @@ SUMMARY:Ridgefield Memorial at Bergen Charter (Varsity Girls Girls Basket
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7481823@njicathletics
+UID:ds:2831:7787549@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T173000
 DTEND;TZID=America/New_York:20261218T193000
@@ -2127,7 +2127,7 @@ SUMMARY:Ridgefield Memorial at Hoboken High School (Varsity Boys Boys Wre
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7787583@njicathletics
+UID:ds:2831:7481822@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T190000
 DTEND;TZID=America/New_York:20261218T210000
@@ -2168,7 +2168,7 @@ SUMMARY:Garfield at Ridgefield Memorial (Junior Varsity Boys Boys Basketb
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2643:7554589@njicathletics
+UID:ds:2643:7787711@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T173000
 DTEND;TZID=America/New_York:20261221T193000
@@ -2323,7 +2323,7 @@ SUMMARY:Hasbrouck Heights at Ridgefield Memorial (Freshman Boys Boys Bask
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2700:7554591@njicathletics
+UID:ds:2700:7787977@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T160000
 DTEND;TZID=America/New_York:20270104T180000
@@ -2503,7 +2503,7 @@ SUMMARY:Ridgefield Memorial at Becton (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7788306@njicathletics
+UID:ds:2831:7759769@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T110000
@@ -2538,7 +2538,7 @@ SUMMARY:Midland Park vs Ridgefield Memorial (Junior Varsity Boys Boys Bas
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2733:7695455@njicathletics
+UID:ds:2733:7788449@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T210000
@@ -2580,7 +2580,7 @@ SUMMARY:Ridgefield Memorial at Secaucus (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2621:7676553@njicathletics
+UID:ds:2621:7788642@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T161500
 DTEND;TZID=America/New_York:20270115T181500
@@ -2597,7 +2597,7 @@ SUMMARY:Ridgefield Memorial at Passaic High School (Varsity Boys Boys Wre
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2621:7788676@njicathletics
+UID:ds:2621:7676432@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T173000
 DTEND;TZID=America/New_York:20270115T193000
@@ -2682,7 +2682,7 @@ SUMMARY:Dwight-Englewood vs Ridgefield Memorial (Girls (8TH) Basketball)
 DESCRIPTION:Girls (8TH) Basketball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7788873@njicathletics
+UID:ds:2831:7481829@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T193000
@@ -2691,7 +2691,7 @@ SUMMARY:Ridgefield Memorial vs Waldwick (Junior Varsity Boys Boys Basketb
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7481828@njicathletics
+UID:ds:2831:7788902@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T210000
@@ -2852,7 +2852,7 @@ SUMMARY:Palisades Park at Ridgefield Memorial (Varsity Boys Boys Basketba
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2785:7759564@njicathletics
+UID:ds:2785:7789326@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T160000
 DTEND;TZID=America/New_York:20270129T180000
@@ -3347,6 +3347,14 @@ DTSTART;TZID=America/New_York:20270330T161500
 DTEND;TZID=America/New_York:20270330T181500
 SUMMARY:Ridgefield Memorial at Saddle Brook (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2815:7839707@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T163000
+DTEND;TZID=America/New_York:20270330T183000
+SUMMARY:Pompton Lakes vs Ridgefield Memorial (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2648:7573419@njicathletics
@@ -3930,6 +3938,22 @@ DTEND;TZID=America/New_York:20270505T181500
 SUMMARY:Ridgefield Memorial vs Saddle River Day (Junior Varsity Boys Boys
   Tennis)
 DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2723:7839717@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270506T160000
+DTEND;TZID=America/New_York:20270506T180000
+SUMMARY:Elmwood Park vs Ridgefield Memorial (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7839717@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270506T160000
+DTEND;TZID=America/New_York:20270506T180000
+SUMMARY:Ridgefield Memorial at Elmwood Park (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2831:7542476@njicathletics

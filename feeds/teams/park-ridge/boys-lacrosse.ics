@@ -23,6 +23,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2789:7845282@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T173000
+DTEND;TZID=America/New_York:20270330T193000
+SUMMARY:Park Ridge vs Fair Lawn High School (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2789:7845290@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T173000
+DTEND;TZID=America/New_York:20270406T193000
+SUMMARY:Park Ridge vs Lakeland Regional High School (Varsity Boys Boys La
+ crosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2789:7736304@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270410T100000
@@ -30,6 +47,14 @@ DTEND;TZID=America/New_York:20270410T120000
 SUMMARY:Park Ridge at Northern Valley Regional High (Varsity Boys Boys La
  crosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2789:7845296@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270413T173000
+DTEND;TZID=America/New_York:20270413T193000
+SUMMARY:Park Ridge vs Rutherford (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2789:7667048@njicathletics
@@ -48,5 +73,14 @@ DTEND;TZID=America/New_York:20270420T194500
 SUMMARY:Park Ridge at Passaic County Technical Institute (Junior Varsity 
  Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2789:7845299@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T173000
+DTEND;TZID=America/New_York:20270427T193000
+SUMMARY:Park Ridge at Indian Hills High School (Varsity Boys Boys Lacross
+ e)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 5:30 PM
 END:VEVENT
 END:VCALENDAR

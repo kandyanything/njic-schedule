@@ -23,14 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2626:7851237@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270304T163000
-DTEND;TZID=America/New_York:20270304T183000
-SUMMARY:Glen Rock at Verona High School (Varsity Girls Girls Lacrosse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2626:7612245@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270318T161500
@@ -72,6 +64,14 @@ DTSTART;TZID=America/New_York:20270322T161500
 DTEND;TZID=America/New_York:20270322T181500
 SUMMARY:Glen Rock vs Mahwah High School (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2626:7851237@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270324T163000
+DTEND;TZID=America/New_York:20270324T183000
+SUMMARY:Glen Rock at Verona High School (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7779688@njicathletics
@@ -538,7 +538,23 @@ SUMMARY:Emerson at Pompton Lakes (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2789:7609313@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T161500
+DTEND;TZID=America/New_York:20270428T181500
+SUMMARY:Park Ridge at Pompton Lakes (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2815:7609313@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T161500
+DTEND;TZID=America/New_York:20270428T181500
+SUMMARY:Pompton Lakes vs Emerson (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2815:7791213@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T161500
 DTEND;TZID=America/New_York:20270428T181500

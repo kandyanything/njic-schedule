@@ -343,20 +343,20 @@ SUMMARY:Waldwick at Mary Help (Freshman Girls Girls Volleyball)
 DESCRIPTION:Freshman Girls Girls Volleyball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2626:7504031@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260903T161500
-DTEND;TZID=America/New_York:20260903T181500
-SUMMARY:Glen Rock vs Waldwick (Freshman Girls Girls Volleyball)
-DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2626:7455353@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260903T161500
 DTEND;TZID=America/New_York:20260903T181500
 SUMMARY:Glen Rock at Waldwick (Varsity Girls Girls Volleyball)
 DESCRIPTION:Varsity Girls Girls Volleyball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2626:7504031@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260903T161500
+DTEND;TZID=America/New_York:20260903T181500
+SUMMARY:Glen Rock vs Waldwick (Freshman Girls Girls Volleyball)
+DESCRIPTION:Freshman Girls Girls Volleyball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2789:7440132@njicathletics
@@ -1979,20 +1979,20 @@ SUMMARY:Garfield vs Waldwick (Junior Varsity Girls Girls Volleyball)
 DESCRIPTION:Junior Varsity Girls Girls Volleyball - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2626:7525962@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261021T160000
-DTEND;TZID=America/New_York:20261021T180000
-SUMMARY:Glen Rock vs Waldwick (Junior Varsity Boys Boys Soccer)
-DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2626:7439996@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261021T160000
 DTEND;TZID=America/New_York:20261021T180000
 SUMMARY:Glen Rock at Waldwick (Varsity Boys Boys Soccer)
 DESCRIPTION:Varsity Boys Boys Soccer - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2626:7525962@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261021T160000
+DTEND;TZID=America/New_York:20261021T180000
+SUMMARY:Glen Rock vs Waldwick (Junior Varsity Boys Boys Soccer)
+DESCRIPTION:Junior Varsity Boys Boys Soccer - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2700:7508826@njicathletics
@@ -2386,6 +2386,14 @@ SUMMARY:Emerson at Waldwick (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2789:7826350@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261205T100000
+DTEND;TZID=America/New_York:20261205T120000
+SUMMARY:Park Ridge at Waldwick (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2916:7826350@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261205T100000
@@ -2501,23 +2509,6 @@ DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
 SUMMARY:Waldwick vs Belleville High School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2831:7845034@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261213T070000
-DTEND;TZID=America/New_York:20261213T090000
-SUMMARY:Ridgefield Memorial at Waldwick (Junior Varsity Boys Boys Wrestli
- ng)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 7:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2916:7845034@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261213T070000
-DTEND;TZID=America/New_York:20261213T090000
-SUMMARY:Waldwick vs Ridgefield Memorial (Var-JV Boys Boys Wrestling)
-DESCRIPTION:Var-JV Boys Boys Wrestling - Home - 7:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2916:7842409@njicathletics
@@ -2958,12 +2949,12 @@ SUMMARY:Waldwick at Clifton High School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2916:7828572@njicathletics
+UID:ds:2916:7849900@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T090000
 DTEND;TZID=America/New_York:20270110T110000
-SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Cheerleading)
-DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 9:00 AM
+SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2916:7788344@njicathletics
@@ -3007,12 +2998,21 @@ SUMMARY:Bogota at Waldwick (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2646:7653804@njicathletics
+UID:ds:2646:7788479@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T200000
-SUMMARY:Hawthorne vs Waldwick (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+SUMMARY:Hawthorne at Waldwick (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2710:7849907@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T200000
+SUMMARY:Manchester Regional vs Waldwick (Varsity Girls Girls Competition 
+ Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2648:7501768@njicathletics
@@ -3039,7 +3039,7 @@ SUMMARY:Pompton Lakes vs Waldwick (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2815:7788575@njicathletics
+UID:ds:2815:7456717@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270113T190000
 DTEND;TZID=America/New_York:20270113T210000
@@ -3088,12 +3088,28 @@ SUMMARY:Waldwick at Indian Hills High School (Junior Varsity Coed Coed Ic
 DESCRIPTION:Junior Varsity Coed Coed Ice Hockey - Away - 6:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2916:7828568@njicathletics
+UID:ds:2916:7849899@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270117T090000
 DTEND;TZID=America/New_York:20270117T110000
-SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Cheerleading)
-DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 9:00 AM
+SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2789:7849909@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T200000
+SUMMARY:Park Ridge vs Waldwick (Varsity Coed Coed Competition Cheer)
+DESCRIPTION:Varsity Coed Coed Competition Cheer - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2916:7849909@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T200000
+SUMMARY:Waldwick at Park Ridge (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2602:7788808@njicathletics
@@ -3121,7 +3137,7 @@ SUMMARY:Eastern Christian at Waldwick (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7788873@njicathletics
+UID:ds:2831:7481829@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T173000
 DTEND;TZID=America/New_York:20270120T193000
@@ -3130,7 +3146,7 @@ SUMMARY:Ridgefield Memorial vs Waldwick (Junior Varsity Boys Boys Basketb
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2831:7481828@njicathletics
+UID:ds:2831:7788902@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T210000
@@ -3319,7 +3335,7 @@ SUMMARY:Waldwick vs Passaic Charter (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2916:7789281@njicathletics
+UID:ds:2916:7706863@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T190000
 DTEND;TZID=America/New_York:20270127T210000
@@ -3448,12 +3464,28 @@ SUMMARY:Waldwick at Bergenfield High School (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2723:7849915@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270202T180000
+DTEND;TZID=America/New_York:20270202T200000
+SUMMARY:Elmwood Park at Waldwick (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2916:7846173@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270202T180000
 DTEND;TZID=America/New_York:20270202T200000
 SUMMARY:Waldwick at Midland Park (Varsity Girls Girls Competition Cheer)
 DESCRIPTION:Varsity Girls Girls Competition Cheer - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2916:7849915@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270202T180000
+DTEND;TZID=America/New_York:20270202T200000
+SUMMARY:Waldwick vs Elmwood Park (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2554:7621109@njicathletics
@@ -3601,12 +3633,12 @@ SUMMARY:Lyndhurst vs Waldwick (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2916:7828602@njicathletics
+UID:ds:2916:7849901@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270207T090000
 DTEND;TZID=America/New_York:20270207T110000
-SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Cheerleading)
-DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 9:00 AM
+SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2733:7766925@njicathletics
@@ -3723,12 +3755,12 @@ SUMMARY:Hawthorne at Waldwick (Middle School Girls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2916:7828604@njicathletics
+UID:ds:2916:7849902@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270221T090000
 DTEND;TZID=America/New_York:20270221T110000
-SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Cheerleading)
-DESCRIPTION:Varsity Girls Girls Cheerleading - Home - 9:00 AM
+SUMMARY:Waldwick vs TBA NJ (Varsity Girls Girls Competition Cheer)
+DESCRIPTION:Varsity Girls Girls Competition Cheer - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2844:7766930@njicathletics
@@ -3995,7 +4027,7 @@ SUMMARY:Eastern Christian at Waldwick (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2645:7542455@njicathletics
+UID:ds:2645:7790806@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T161500
 DTEND;TZID=America/New_York:20270412T181500
@@ -4134,6 +4166,30 @@ DTSTART;TZID=America/New_York:20270422T113200
 DTEND;TZID=America/New_York:20270422T133200
 SUMMARY:Garfield vs Waldwick (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Home - 11:32 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7849848@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T100000
+DTEND;TZID=America/New_York:20270424T120000
+SUMMARY:Emerson at Waldwick (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2789:7849848@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T100000
+DTEND;TZID=America/New_York:20270424T120000
+SUMMARY:Park Ridge at Waldwick (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2916:7849848@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T100000
+DTEND;TZID=America/New_York:20270424T120000
+SUMMARY:Waldwick vs Emerson (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2916:7735907@njicathletics

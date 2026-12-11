@@ -23,20 +23,28 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2918:7841803@njicathletics
+UID:ds:2815:7839707@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T163000
+DTEND;TZID=America/New_York:20270330T183000
+SUMMARY:Pompton Lakes vs Ridgefield Memorial (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7841803@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T190000
 DTEND;TZID=America/New_York:20270427T210000
-SUMMARY:Wallington vs Ridgefield Memorial (Varsity Girls Flag Football)
-DESCRIPTION:Varsity Girls Flag Football - Home - 7:00 PM
+SUMMARY:Ridgefield Memorial at Wallington (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2948:7849052@njicathletics
+UID:ds:2831:7849052@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270429T190000
 DTEND;TZID=America/New_York:20270429T210000
-SUMMARY:Wood-Ridge at Ridgefield Memorial (Varsity Girls Flag Football)
-DESCRIPTION:Varsity Girls Flag Football - Away - 7:00 PM
+SUMMARY:Ridgefield Memorial vs Wood-Ridge (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2723:7839717@njicathletics
@@ -45,6 +53,14 @@ DTSTART;TZID=America/New_York:20270506T160000
 DTEND;TZID=America/New_York:20270506T180000
 SUMMARY:Elmwood Park vs Ridgefield Memorial (Varsity Girls Flag Football)
 DESCRIPTION:Varsity Girls Flag Football - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2831:7839717@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270506T160000
+DTEND;TZID=America/New_York:20270506T180000
+SUMMARY:Ridgefield Memorial at Elmwood Park (Varsity Girls Flag Football)
+DESCRIPTION:Varsity Girls Flag Football - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2621:7850881@njicathletics

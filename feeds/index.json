@@ -1,6 +1,6 @@
 {
   "conference": "North Jersey Interscholastic Conference",
-  "generated": "2026-12-16T16:49:52.295Z",
+  "generated": "2026-12-16T18:09:41.212Z",
   "all": "feeds/all.ics",
   "rss": "feeds/rss.xml",
   "teams": "feeds/teams.json",
@@ -52,7 +52,7 @@
       "slug": "elmwood-park",
       "path": "feeds/schools/elmwood-park.ics",
       "rss": "feeds/schools/elmwood-park.xml",
-      "games": 796
+      "games": 795
     },
     {
       "name": "Emerson",
@@ -108,7 +108,7 @@
       "slug": "leonia",
       "path": "feeds/schools/leonia.ics",
       "rss": "feeds/schools/leonia.xml",
-      "games": 735
+      "games": 736
     },
     {
       "name": "Lodi",
@@ -122,7 +122,7 @@
       "slug": "lyndhurst",
       "path": "feeds/schools/lyndhurst.ics",
       "rss": "feeds/schools/lyndhurst.xml",
-      "games": 516
+      "games": 518
     },
     {
       "name": "Manchester Regional",
@@ -157,14 +157,14 @@
       "slug": "north-arlington",
       "path": "feeds/schools/north-arlington.ics",
       "rss": "feeds/schools/north-arlington.xml",
-      "games": 412
+      "games": 413
     },
     {
       "name": "Palisades Park",
       "slug": "palisades-park",
       "path": "feeds/schools/palisades-park.ics",
       "rss": "feeds/schools/palisades-park.xml",
-      "games": 418
+      "games": 422
     },
     {
       "name": "Park Ridge",
@@ -206,7 +206,7 @@
       "slug": "saddle-brook",
       "path": "feeds/schools/saddle-brook.ics",
       "rss": "feeds/schools/saddle-brook.xml",
-      "games": 528
+      "games": 529
     },
     {
       "name": "Saddle River Day",
@@ -386,13 +386,6 @@
       "games": 484
     },
     {
-      "name": "Cheerleading-winter",
-      "slug": "cheerleading-winter",
-      "path": "feeds/sports/cheerleading-winter.ics",
-      "rss": "feeds/sports/cheerleading-winter.xml",
-      "games": 5
-    },
-    {
       "name": "Coed (8TH) Cross Country",
       "slug": "coed-8th-cross-country",
       "path": "feeds/sports/coed-8th-cross-country.ics",
@@ -419,6 +412,13 @@
       "path": "feeds/sports/coed-cheerleading.ics",
       "rss": "feeds/sports/coed-cheerleading.xml",
       "games": 7
+    },
+    {
+      "name": "Coed Cheerleading-winter",
+      "slug": "coed-cheerleading-winter",
+      "path": "feeds/sports/coed-cheerleading-winter.ics",
+      "rss": "feeds/sports/coed-cheerleading-winter.xml",
+      "games": 1
     },
     {
       "name": "Coed Competition Cheer",
@@ -561,11 +561,18 @@
       "games": 7
     },
     {
+      "name": "Girls Cheerleading-winter",
+      "slug": "girls-cheerleading-winter",
+      "path": "feeds/sports/girls-cheerleading-winter.ics",
+      "rss": "feeds/sports/girls-cheerleading-winter.xml",
+      "games": 8
+    },
+    {
       "name": "Girls Competition Cheer",
       "slug": "girls-competition-cheer",
       "path": "feeds/sports/girls-competition-cheer.ics",
       "rss": "feeds/sports/girls-competition-cheer.xml",
-      "games": 44
+      "games": 43
     },
     {
       "name": "Girls Cross Country",
@@ -656,7 +663,7 @@
       "slug": "softball",
       "path": "feeds/sports/softball.ics",
       "rss": "feeds/sports/softball.xml",
-      "games": 469
+      "games": 470
     },
     {
       "name": "Unified Bowling",
@@ -972,15 +979,6 @@
       "games": 416
     },
     {
-      "sport": "Cheerleading-winter",
-      "level": "Varsity",
-      "name": "Varsity Cheerleading-winter",
-      "slug": "varsity--cheerleading-winter",
-      "path": "feeds/sports/varsity--cheerleading-winter.ics",
-      "rss": "feeds/sports/varsity--cheerleading-winter.xml",
-      "games": 5
-    },
-    {
       "sport": "Coed Bowling",
       "level": "Unified",
       "name": "Unified Coed Bowling",
@@ -1006,6 +1004,15 @@
       "path": "feeds/sports/varsity--coed-bowling.ics",
       "rss": "feeds/sports/varsity--coed-bowling.xml",
       "games": 202
+    },
+    {
+      "sport": "Coed Cheerleading-winter",
+      "level": "Varsity",
+      "name": "Varsity Coed Cheerleading-winter",
+      "slug": "varsity--coed-cheerleading-winter",
+      "path": "feeds/sports/varsity--coed-cheerleading-winter.ics",
+      "rss": "feeds/sports/varsity--coed-cheerleading-winter.xml",
+      "games": 1
     },
     {
       "sport": "Coed Cheerleading",
@@ -1242,6 +1249,15 @@
       "games": 51
     },
     {
+      "sport": "Girls Cheerleading-winter",
+      "level": "Varsity",
+      "name": "Varsity Girls Cheerleading-winter",
+      "slug": "varsity--girls-cheerleading-winter",
+      "path": "feeds/sports/varsity--girls-cheerleading-winter.ics",
+      "rss": "feeds/sports/varsity--girls-cheerleading-winter.xml",
+      "games": 8
+    },
+    {
       "sport": "Girls Cheerleading",
       "level": "Varsity",
       "name": "Varsity Girls Cheerleading",
@@ -1257,7 +1273,7 @@
       "slug": "varsity--girls-competition-cheer",
       "path": "feeds/sports/varsity--girls-competition-cheer.ics",
       "rss": "feeds/sports/varsity--girls-competition-cheer.xml",
-      "games": 44
+      "games": 43
     },
     {
       "sport": "Girls Cross Country",
@@ -1509,7 +1525,7 @@
       "slug": "varsity--softball",
       "path": "feeds/sports/varsity--softball.ics",
       "rss": "feeds/sports/varsity--softball.xml",
-      "games": 399
+      "games": 400
     },
     {
       "sport": "Unified Bowling",

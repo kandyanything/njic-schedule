@@ -23,6 +23,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ds:2843:7588626@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260904T160000
+DTEND;TZID=America/New_York:20260904T180000
+SUMMARY:Saddle Brook at Livingston High School (Varsity Girls Girls Cross
+  Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2703:7603311@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260910T160000
@@ -47,6 +56,14 @@ SUMMARY:Hasbrouck Heights vs TBD (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2843:7582884@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260912T113000
+DTEND;TZID=America/New_York:20260912T133000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2815:7586618@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20260912
@@ -55,38 +72,12 @@ SUMMARY:Pompton Lakes at TBA NJ (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2602:7461883@njicathletics
+UID:ds:2843:7582886@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T164000
-DTEND;TZID=America/New_York:20260915T184000
-SUMMARY:Eastern Christian at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:40 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2602:7518217@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T164000
-DTEND;TZID=America/New_York:20260915T184000
-SUMMARY:Eastern Christian vs Park Ridge (Varsity Girls Girls Cross Countr
- y)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 4:40 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2602:7613940@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T164000
-DTEND;TZID=America/New_York:20260915T184000
-SUMMARY:Eastern Christian at New Milford (Varsity Girls Girls Cross Count
- ry)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:40 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2621:7570115@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T164000
-DTEND;TZID=America/New_York:20260915T184000
-SUMMARY:Garfield at Leonia (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:40 PM
+DTSTART;TZID=America/New_York:20260915T163000
+DTEND;TZID=America/New_York:20260915T183000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7506584@njicathletics
@@ -131,6 +122,15 @@ SUMMARY:New Milford at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:40 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2758:7518217@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260915T164000
+DTEND;TZID=America/New_York:20260915T184000
+SUMMARY:New Milford at Eastern Christian (Varsity Girls Girls Cross Count
+ ry)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:40 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2815:7518217@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T164000
@@ -148,28 +148,12 @@ SUMMARY:Pompton Lakes at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:40 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2841:7570115@njicathletics
+UID:ds:2841:7506584@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260915T164000
 DTEND;TZID=America/New_York:20260915T184000
 SUMMARY:Rutherford at Leonia (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:40 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2554:7515179@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T170500
-DTEND;TZID=America/New_York:20260915T190500
-SUMMARY:Butler at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:05 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2582:7515179@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T170500
-DTEND;TZID=America/New_York:20260915T190500
-SUMMARY:Cresskill at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:05 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2717:7515179@njicathletics
@@ -180,12 +164,12 @@ SUMMARY:Mary Help at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:05 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2621:7546033@njicathletics
+UID:ds:2854:7515179@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T172000
-DTEND;TZID=America/New_York:20260915T192000
-SUMMARY:Garfield at Leonia (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
+DTSTART;TZID=America/New_York:20260915T170500
+DTEND;TZID=America/New_York:20260915T190500
+SUMMARY:Saint Mary at NJIC (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:05 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7546033@njicathletics
@@ -210,55 +194,6 @@ DTSTART;TZID=America/New_York:20260915T172000
 DTEND;TZID=America/New_York:20260915T192000
 SUMMARY:Rutherford at Leonia (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2648:7603307@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T173000
-DTEND;TZID=America/New_York:20260915T193000
-SUMMARY:Becton at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2648:7503372@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T173000
-DTEND;TZID=America/New_York:20260915T193000
-SUMMARY:Becton at Elmwood Park (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2598:7603307@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T173000
-DTEND;TZID=America/New_York:20260915T193000
-SUMMARY:Dwight-Englewood at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2598:7503372@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T173000
-DTEND;TZID=America/New_York:20260915T193000
-SUMMARY:Dwight-Englewood at Elmwood Park (Varsity Girls Girls Cross Count
- ry)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2723:7603307@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T173000
-DTEND;TZID=America/New_York:20260915T193000
-SUMMARY:Elmwood Park at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2723:7503372@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260915T173000
-DTEND;TZID=America/New_York:20260915T193000
-SUMMARY:Elmwood Park vs Lyndhurst (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2643:7503372@njicathletics
@@ -342,6 +277,14 @@ SUMMARY:Waldwick at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2843:7582888@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260918T153000
+DTEND;TZID=America/New_York:20260918T173000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2644:7553169@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260919T090000
@@ -372,22 +315,6 @@ DTSTART;TZID=America/New_York:20260919T090000
 DTEND;TZID=America/New_York:20260919T110000
 SUMMARY:Ridgefield Memorial at TBA NJ (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2648:7503376@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260922T172000
-DTEND;TZID=America/New_York:20260922T192000
-SUMMARY:Becton at Elmwood Park (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2723:7503376@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260922T172000
-DTEND;TZID=America/New_York:20260922T192000
-SUMMARY:Elmwood Park vs Lodi (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2643:7503376@njicathletics
@@ -438,23 +365,6 @@ SUMMARY:Waldwick at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2602:7581456@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T164500
-DTEND;TZID=America/New_York:20260923T184500
-SUMMARY:Eastern Christian vs New Milford (Varsity Girls Girls Cross Count
- ry)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 4:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2602:7518218@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T164500
-DTEND;TZID=America/New_York:20260923T184500
-SUMMARY:Eastern Christian vs Secaucus (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 4:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2644:7553160@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T164500
@@ -472,20 +382,39 @@ SUMMARY:Hasbrouck Heights at Eastern Christian (Varsity Girls Girls Cross
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2598:7603308@njicathletics
+UID:ds:2758:7518218@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T170500
-DTEND;TZID=America/New_York:20260923T190500
-SUMMARY:Dwight-Englewood at Rutherford (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:05 PM
+DTSTART;TZID=America/New_York:20260923T164500
+DTEND;TZID=America/New_York:20260923T184500
+SUMMARY:New Milford at Eastern Christian (Varsity Girls Girls Cross Count
+ ry)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2621:7603308@njicathletics
+UID:ds:2843:7553160@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T170500
-DTEND;TZID=America/New_York:20260923T190500
-SUMMARY:Garfield at Rutherford (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:05 PM
+DTSTART;TZID=America/New_York:20260923T164500
+DTEND;TZID=America/New_York:20260923T184500
+SUMMARY:Saddle Brook at Hasbrouck Heights (Varsity Girls Girls Cross Coun
+ try)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2843:7581456@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T164500
+DTEND;TZID=America/New_York:20260923T184500
+SUMMARY:Saddle Brook at Eastern Christian (Varsity Girls Girls Cross Coun
+ try)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:38258:7518218@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T164500
+DTEND;TZID=America/New_York:20260923T184500
+SUMMARY:Secaucus at Eastern Christian (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2703:7603308@njicathletics
@@ -503,54 +432,6 @@ DTEND;TZID=America/New_York:20260923T190500
 SUMMARY:Manchester Regional at Rutherford (Varsity Girls Girls Cross Coun
  try)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:05 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2648:7506544@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T172000
-DTEND;TZID=America/New_York:20260923T192000
-SUMMARY:Becton at Leonia (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2648:7530096@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T172000
-DTEND;TZID=America/New_York:20260923T192000
-SUMMARY:Becton at Lodi (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2648:7579636@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T172000
-DTEND;TZID=America/New_York:20260923T192000
-SUMMARY:Becton vs TBD (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2554:7531076@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T172000
-DTEND;TZID=America/New_York:20260923T192000
-SUMMARY:Butler at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2723:7506544@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T172000
-DTEND;TZID=America/New_York:20260923T192000
-SUMMARY:Elmwood Park at Leonia (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2621:7545623@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260923T172000
-DTEND;TZID=America/New_York:20260923T192000
-SUMMARY:Garfield at Lodi (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7530096@njicathletics
@@ -593,6 +474,14 @@ SUMMARY:Leonia at Lodi (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2700:7545623@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260923T172000
+DTEND;TZID=America/New_York:20260923T192000
+SUMMARY:Lodi vs Garfield (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Home - 5:20 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2785:7476303@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T172000
@@ -625,12 +514,12 @@ SUMMARY:Waldwick at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2598:7510008@njicathletics
+UID:ds:2703:7510008@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260923T175500
 DTEND;TZID=America/New_York:20260923T195500
-SUMMARY:Dwight-Englewood at Lyndhurst (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
+SUMMARY:Lyndhurst vs Dwight-Englewood (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Home - 5:55 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2710:7510008@njicathletics
@@ -666,12 +555,20 @@ SUMMARY:Pompton Lakes at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2598:7491431@njicathletics
+UID:ds:2844:7461887@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260928T163000
-DTEND;TZID=America/New_York:20260928T183000
-SUMMARY:Dwight-Englewood at Lodi (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:30 PM
+DTSTART;TZID=America/New_York:20260923T175500
+DTEND;TZID=America/New_York:20260923T195500
+SUMMARY:Saddle River Day at NJIC (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2843:7582892@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260926T113000
+DTEND;TZID=America/New_York:20260926T133000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7491431@njicathletics
@@ -679,14 +576,6 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260928T163000
 DTEND;TZID=America/New_York:20260928T183000
 SUMMARY:Glen Rock at Lodi (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2598:7603309@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T163000
-DTEND;TZID=America/New_York:20260929T183000
-SUMMARY:Dwight-Englewood at Leonia (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -722,20 +611,13 @@ SUMMARY:PCSST at Hasbrouck Heights (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2648:7579640@njicathletics
+UID:ds:2844:7553167@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T164500
-DTEND;TZID=America/New_York:20260929T184500
-SUMMARY:Becton vs TBD (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 4:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2554:7515559@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T164500
-DTEND;TZID=America/New_York:20260929T184500
-SUMMARY:Butler at Palisades Park (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:45 PM
+DTSTART;TZID=America/New_York:20260929T163000
+DTEND;TZID=America/New_York:20260929T183000
+SUMMARY:Saddle River Day at Hasbrouck Heights (Varsity Girls Girls Cross 
+ Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2645:7515559@njicathletics
@@ -761,39 +643,6 @@ DTSTART;TZID=America/New_York:20260929T164500
 DTEND;TZID=America/New_York:20260929T184500
 SUMMARY:Waldwick at Palisades Park (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 4:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2598:7546034@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T172000
-DTEND;TZID=America/New_York:20260929T192000
-SUMMARY:Dwight-Englewood at Lodi (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2598:7506533@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T172000
-DTEND;TZID=America/New_York:20260929T192000
-SUMMARY:Dwight-Englewood at Leonia (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2602:7518219@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T172000
-DTEND;TZID=America/New_York:20260929T192000
-SUMMARY:Eastern Christian vs PCSST (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 5:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2602:7581460@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T172000
-DTEND;TZID=America/New_York:20260929T192000
-SUMMARY:Eastern Christian vs New Milford (Varsity Girls Girls Cross Count
- ry)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7546034@njicathletics
@@ -870,12 +719,13 @@ SUMMARY:PCSST at Eastern Christian (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2582:7476304@njicathletics
+UID:ds:2844:7518219@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260929T175500
-DTEND;TZID=America/New_York:20260929T195500
-SUMMARY:Cresskill at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
+DTSTART;TZID=America/New_York:20260929T172000
+DTEND;TZID=America/New_York:20260929T192000
+SUMMARY:Saddle River Day at Eastern Christian (Varsity Girls Girls Cross 
+ Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2717:7476304@njicathletics
@@ -899,6 +749,30 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20260929T175500
 DTEND;TZID=America/New_York:20260929T195500
 SUMMARY:Ridgefield Memorial at NJIC (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2843:7461890@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260929T175500
+DTEND;TZID=America/New_York:20260929T195500
+SUMMARY:Saddle Brook at NJIC (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2854:7476304@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260929T175500
+DTEND;TZID=America/New_York:20260929T195500
+SUMMARY:Saint Mary at NJIC (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:38258:7461890@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20260929T175500
+DTEND;TZID=America/New_York:20260929T195500
+SUMMARY:Secaucus at NJIC (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 5:55 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -926,28 +800,12 @@ SUMMARY:Glen Rock at TBD (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 1:35 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2648:7503799@njicathletics
+UID:ds:2844:7657973@njicathletics
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261006T143000
-DTEND;TZID=America/New_York:20261006T163000
-SUMMARY:Becton vs TBD (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Home - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2582:7525429@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261006T143000
-DTEND;TZID=America/New_York:20261006T163000
-SUMMARY:Cresskill at NJIC (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2598:7510074@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261006T143000
-DTEND;TZID=America/New_York:20261006T163000
-SUMMARY:Dwight-Englewood at Lyndhurst (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 2:30 PM
+DTSTART;TZID=America/New_York:20261003T143500
+DTEND;TZID=America/New_York:20261003T163500
+SUMMARY:Saddle River Day vs TBD (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Home - 2:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7546036@njicathletics
@@ -963,6 +821,14 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T143000
 DTEND;TZID=America/New_York:20261006T163000
 SUMMARY:Hasbrouck Heights vs TBD (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Home - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2703:7510074@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261006T143000
+DTEND;TZID=America/New_York:20261006T163000
+SUMMARY:Lyndhurst vs Dwight-Englewood (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -988,6 +854,14 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261006T143000
 DTEND;TZID=America/New_York:20261006T163000
 SUMMARY:Ridgefield Memorial at NJIC (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2843:7582915@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261006T143000
+DTEND;TZID=America/New_York:20261006T163000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1024,6 +898,14 @@ SUMMARY:North Arlington vs TBA NJ (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2843:7582921@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261017T100000
+DTEND;TZID=America/New_York:20261017T120000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2626:7690150@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261017T101500
@@ -1054,14 +936,6 @@ DTSTART;TZID=America/New_York:20261017T123000
 DTEND;TZID=America/New_York:20261017T143000
 SUMMARY:Lyndhurst at TBD (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 12:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2582:7700208@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261017T130000
-DTEND;TZID=America/New_York:20261017T150000
-SUMMARY:Cresskill at TBD (Varsity Girls Girls Cross Country)
-DESCRIPTION:Varsity Girls Girls Cross Country - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2831:7690209@njicathletics
@@ -1136,6 +1010,14 @@ SUMMARY:Hasbrouck Heights vs TBD (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2843:7582928@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261031T100000
+DTEND;TZID=America/New_York:20261031T120000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2815:7633352@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261031T110000
@@ -1160,6 +1042,14 @@ SUMMARY:Lyndhurst at TBD (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:ds:2843:7582929@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261107T100000
+DTEND;TZID=America/New_York:20261107T120000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:ds:2626:7656535@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261107T123000
@@ -1174,6 +1064,14 @@ DTSTART;TZID=America/New_York:20261107T133000
 DTEND;TZID=America/New_York:20261107T153000
 SUMMARY:Hasbrouck Heights vs TBD (Varsity Girls Girls Cross Country)
 DESCRIPTION:Varsity Girls Girls Cross Country - Home - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2843:7582930@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261114T100000
+DTEND;TZID=America/New_York:20261114T120000
+SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Girls Cross Country)
+DESCRIPTION:Varsity Girls Girls Cross Country - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2644:7553176@njicathletics

@@ -23,14 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2843:7451766@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20260901T160000
-DTEND;TZID=America/New_York:20260901T180000
-SUMMARY:Saddle Brook at Pompton Lakes (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2815:7772041@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270315T160000
@@ -72,14 +64,6 @@ DTSTART;TZID=America/New_York:20270315T163000
 DTEND;TZID=America/New_York:20270315T183000
 SUMMARY:Harrison at Memorial High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2843:7846639@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270315T163000
-DTEND;TZID=America/New_York:20270315T183000
-SUMMARY:Saddle Brook vs Ramapo High School (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2626:7841478@njicathletics
@@ -544,12 +528,12 @@ SUMMARY:Rutherford at Wallington (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2854:7826546@njicathletics
+UID:ds:2948:7826546@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T160000
 DTEND;TZID=America/New_York:20270330T180000
-SUMMARY:Saint Mary at Wood-Ridge (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+SUMMARY:Wood-Ridge vs Saint Mary (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2582:7556129@njicathletics
@@ -624,12 +608,12 @@ SUMMARY:Elmwood Park at Becton (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2854:7844820@njicathletics
+UID:ds:2918:7844820@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T160000
 DTEND;TZID=America/New_York:20270401T180000
-SUMMARY:Saint Mary vs Wallington (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+SUMMARY:Wallington at Saint Mary (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2582:7556135@njicathletics
@@ -704,12 +688,12 @@ SUMMARY:Glen Rock at Pompton Lakes (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2843:7742426@njicathletics
+UID:ds:2918:7742426@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270403T100000
 DTEND;TZID=America/New_York:20270403T120000
-SUMMARY:Saddle Brook vs Wallington (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
+SUMMARY:Wallington at Saddle Brook (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2582:7862159@njicathletics
@@ -846,14 +830,6 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270405T161500
 DTEND;TZID=America/New_York:20270405T181500
 SUMMARY:Pompton Lakes at Rutherford (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2843:7563797@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270405T161500
-DTEND;TZID=America/New_York:20270405T181500
-SUMMARY:Saddle Brook at Elmwood Park (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1106,15 +1082,6 @@ DTEND;TZID=America/New_York:20270409T181500
 SUMMARY:Wood-Ridge at Northern Valley Regional High (Varsity Girls Softba
  ll)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2843:7770277@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270410T100000
-DTEND;TZID=America/New_York:20270410T120000
-SUMMARY:Saddle Brook vs Westwood Regional Senior High School (Varsity Gir
- ls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2646:7650565@njicathletics
@@ -1494,14 +1461,6 @@ SUMMARY:New Milford vs Wallington (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2843:7742446@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270417T090000
-DTEND;TZID=America/New_York:20270417T110000
-SUMMARY:Saddle Brook at TBA NJ (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2758:7838541@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270417T100000
@@ -1558,14 +1517,6 @@ DTSTART;TZID=America/New_York:20270419T040000
 DTEND;TZID=America/New_York:20270419T060000
 SUMMARY:PCSST vs Saddle River Day (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2844:7827241@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T040000
-DTEND;TZID=America/New_York:20270419T060000
-SUMMARY:Saddle River Day at PCSST (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2723:7742151@njicathletics
@@ -1670,14 +1621,6 @@ DTSTART;TZID=America/New_York:20270420T160000
 DTEND;TZID=America/New_York:20270420T180000
 SUMMARY:PCSST at Saddle Brook (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2843:7568304@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270420T160000
-DTEND;TZID=America/New_York:20270420T180000
-SUMMARY:Saddle Brook vs PCSST (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2582:7858574@njicathletics
@@ -1939,14 +1882,6 @@ SUMMARY:Mary Help vs Cresskill (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2843:7563803@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270423T161500
-DTEND;TZID=America/New_York:20270423T181500
-SUMMARY:Saddle Brook vs Elmwood Park (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2602:7569101@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270423T180000
@@ -1978,14 +1913,6 @@ DTEND;TZID=America/New_York:20270424T130000
 SUMMARY:Midland Park vs Morris Catholic High School (Varsity Girls Softba
  ll)
 DESCRIPTION:Varsity Girls Softball - Home - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2843:7742427@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270424T110000
-DTEND;TZID=America/New_York:20270424T130000
-SUMMARY:Saddle Brook at Teaneck High School (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2916:7714027@njicathletics
@@ -2405,15 +2332,6 @@ SUMMARY:Leonia vs Elmwood Park (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2854:7732633@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270501T100000
-DTEND;TZID=America/New_York:20270501T120000
-SUMMARY:Saint Mary at Middletown North High School (Varsity Girls Softbal
- l)
-DESCRIPTION:Varsity Girls Softball - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2918:7782516@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270501T100000
@@ -2453,15 +2371,6 @@ DTSTART;TZID=America/New_York:20270501T120000
 DTEND;TZID=America/New_York:20270501T140000
 SUMMARY:Waldwick vs Northern Valley Regional High (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2854:7732628@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270501T123000
-DTEND;TZID=America/New_York:20270501T143000
-SUMMARY:Saint Mary at Middletown South High School (Varsity Girls Softbal
- l)
-DESCRIPTION:Varsity Girls Softball - Away - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2643:7827249@njicathletics
@@ -2582,15 +2491,6 @@ DTSTART;TZID=America/New_York:20270504T160000
 DTEND;TZID=America/New_York:20270504T180000
 SUMMARY:PCSST vs Passaic High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2843:7742431@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270504T163000
-DTEND;TZID=America/New_York:20270504T183000
-SUMMARY:Saddle Brook at Cliffside Park High School (Varsity Girls Softbal
- l)
-DESCRIPTION:Varsity Girls Softball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2598:7827255@njicathletics
@@ -2729,14 +2629,6 @@ SUMMARY:Pompton Lakes at Waldwick (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2843:7563809@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270505T161500
-DTEND;TZID=America/New_York:20270505T181500
-SUMMARY:Saddle Brook at Mary Help (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2643:7708417@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T163000
@@ -2796,15 +2688,6 @@ SUMMARY:Pompton Lakes vs Wallkill Valley Regional High School (Varsity Gi
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2843:7742346@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270507T161500
-DTEND;TZID=America/New_York:20270507T181500
-SUMMARY:Saddle Brook at Northern Highlands Regional High School (Varsity 
- Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:ds:2918:7613337@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270507T161500
@@ -2821,20 +2704,20 @@ SUMMARY:Harrison vs Memorial High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2843:7827049@njicathletics
+UID:ds:2948:7827049@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270508T090000
 DTEND;TZID=America/New_York:20270508T110000
-SUMMARY:Saddle Brook at Wood-Ridge (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 9:00 AM
+SUMMARY:Wood-Ridge vs Saddle Brook (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2843:7770279@njicathletics
+UID:ds:2948:7770279@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270508T100000
 DTEND;TZID=America/New_York:20270508T120000
-SUMMARY:Saddle Brook at Wood-Ridge (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 10:00 AM
+SUMMARY:Wood-Ridge vs Saddle Brook (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2582:7862171@njicathletics
@@ -2931,14 +2814,6 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270512T161500
 DTEND;TZID=America/New_York:20270512T181500
 SUMMARY:Elmwood Park at Wallington (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2843:7742435@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270512T161500
-DTEND;TZID=America/New_York:20270512T181500
-SUMMARY:Saddle Brook at Hackensack High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -3085,14 +2960,6 @@ DTSTART;TZID=America/New_York:20270518T160000
 DTEND;TZID=America/New_York:20270518T180000
 SUMMARY:PCSST at Saddle River Day (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2844:7827260@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270518T160000
-DTEND;TZID=America/New_York:20270518T180000
-SUMMARY:Saddle River Day vs PCSST (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2918:7827058@njicathletics

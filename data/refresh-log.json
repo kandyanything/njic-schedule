@@ -2,6 +2,10 @@
   "_comment": "Rolling log of schedule-refresh runs, newest first. ok=false means the run happened but the build failed, so the data is unchanged.",
   "checks": [
     {
+      "at": "2026-12-22T09:45:22Z",
+      "ok": false
+    },
+    {
       "at": "2026-12-22T02:33:30Z",
       "ok": false
     },
@@ -283,10 +287,6 @@
     },
     {
       "at": "2026-12-12T10:27:52Z",
-      "ok": true
-    },
-    {
-      "at": "2026-12-11T20:50:27Z",
       "ok": true
     }
   ]

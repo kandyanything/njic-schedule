@@ -42,6 +42,11 @@
     return new Intl.DateTimeFormat('en-US', { timeZone: ET, hour: 'numeric', minute: '2-digit' })
       .format(new Date(iso)).replace(/\s?AM$/, 'a').replace(/\s?PM$/, 'p');
   }
+  function etStamp(iso) {
+    if (!iso) return '—';
+    if (etDay(iso) === TODAY) return etClock(iso);
+    return new Intl.DateTimeFormat('en-US', { timeZone: ET, month: 'short', day: 'numeric' }).format(new Date(iso));
+  }
   function initialDays() { return state.view === 'full' ? 40 : 10; }
   function byDateTime(a, b) { return a.date === b.date ? (a.time || '99:99').localeCompare(b.time || '99:99') : a.date.localeCompare(b.date); }
 
@@ -74,37 +79,12 @@
     var c = (INDEX.counts || {});
     setStat('games', (c.deduped || ALL.length || 0).toLocaleString());
     setStat('sports', (INDEX.sports || []).length || '—');
-    Promise.all([
-      loadJSON('data/refresh-log.json').catch(function () { return null; }),
-      loadJSON('data/fetched.json').catch(function () { return null; }),
-    ]).then(function (r) {
-      var log = r[0], f = r[1];
-      var checks = (log && Array.isArray(log.checks)) ? log.checks : [];
-      var last = checks.length ? checks[0].at : ((f && f.fetched) || INDEX.generated);
-      // A clock time rather than "3h ago": it says the same thing without
-      // reading as staleness, and it does not imply a cadence we do not keep.
-      setStat('updated', etClock(last));
-      renderChecks(checks, last);
-      var fu = $('.foot-updated');
-      if (fu && last) fu.textContent = 'Last checked ' + etClock(last) + ' ET.';
-    });
-  }
-  // Show the times the schedule was actually checked today. This is a receipt,
-  // not a claim - if a run is missed the gap is visible, which is the point.
-  function renderChecks(checks, last) {
-    var el = $('.refresh-strip'); if (!el) return;
-    var mine = checks.filter(function (c) { return c && c.at && etDay(c.at) === TODAY; });
-    if (!mine.length) {
-      el.textContent = last ? 'Last checked ' + etClock(last) + ' ET' : '';
-      return;
-    }
-    var times = mine.slice().reverse().map(function (c) {
-      return '<span class="rs-time' + (c.ok === false ? ' is-warn' : '') + '"'
-        + (c.ok === false ? ' title="the site was checked, but that build failed so the data did not change"' : '')
-        + '>' + etClock(c.at) + '</span>';
-    });
-    el.innerHTML = '<span class="rs-label">Checked today</span>' + times.join('<i aria-hidden="true">·</i>')
-      + '<span class="rs-tz">ET</span>';
+    // When the schools' own pages were last read - not when the site last tried.
+    var last = INDEX.asOf || INDEX.generated;
+    setStat('updated', etStamp(last));
+    var words = last ? 'Schedules last updated ' + (etDay(last) === TODAY ? 'today' : etStamp(last)) + ' at ' + etClock(last) + ' ET' : '';
+    var strip = $('.refresh-strip'); if (strip) strip.textContent = words;
+    var fu = $('.foot-updated'); if (fu && last) fu.textContent = words + '.';
   }
   function setStat(k, v) { var el = $('[data-stat="' + k + '"]'); if (el) el.textContent = v; }
 

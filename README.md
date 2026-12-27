@@ -5,7 +5,7 @@ Conference (NJIC)** — all 35 member schools, every sport, one site. Filter it,
 print it, and subscribe from Google / Apple / Outlook calendars or RSS.
 
 Static site (HTML/CSS/JS, no build step). Schedules are read from each school's
-**DigitalSports** feed and rebuilt every few hours by a GitHub Action.
+**DigitalSports** feed and read once a day by a GitHub Action.
 
 ## Run locally
 Requires Node.js 18+. No install needed:

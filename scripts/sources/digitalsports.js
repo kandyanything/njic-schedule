@@ -121,7 +121,7 @@ async function discoverEntity(origin) {
 async function fetchSchool(school, startDate, endDate, opts = {}) {
     const pause = opts.pauseMs == null ? 700 : opts.pauseMs;
     const origin = new URL(school.url).origin;
-    const { entityId, entityType } = await discoverEntity(origin);
+    const { entityId, entityType } = opts.entity || await discoverEntity(origin);
 
     const events = [];
     for (const [start, end, label] of monthsBetween(startDate, endDate)) {

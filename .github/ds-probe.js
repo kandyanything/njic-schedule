@@ -1,38 +1,36 @@
-// TEMPORARY TEST, not part of the site. A dry run of the real reader for THREE
-// schools under the named reader: nine requests, 10.5 s apart (the pace
-// DigitalSports' robots.txt asks for). Reads nothing into the site, writes
-// nothing. It reports how the live schedule differs from the saved one.
-const path = require('path');
-const HONEST = 'Mozilla/5.0 (compatible; AthlitiqBot/1.0; +https://athlitiq.com)';
-const realFetch = global.fetch;
-let sent = 0;
-global.fetch = (url, init = {}) => { sent++; return realFetch(url, { ...init, headers: { ...(init.headers || {}), 'User-Agent': HONEST } }); };
-
-const ds = require(path.join(process.cwd(), 'scripts/sources/digitalsports'));
-const schools = require(path.join(process.cwd(), 'scripts/ds-schools.json')).slice(0, 3);
-const cache = require(path.join(process.cwd(), 'scripts/ds-cache.json'));
+// TEMPORARY TEST, not part of the site. Seven requests, 10.5 s apart (the pace
+// DigitalSports' robots.txt asks for): does the firewall accept each
+// conference site's own reader name? Reads nothing into the site.
+const ua = (name, site) => `Mozilla/5.0 (compatible; ${name}-ScheduleBot/1.0; +https://${site})`;
+const tests = [
+    ['NJAC',                  'nwjerseyac.org',          'https://chathamathletics.digitalsports.com'],
+    ['UnionCountyConference', 'uccathletics.com',        'https://60720.digitalsports.com'],
+    ['SuperEssexConference',  'secconferencenj.com',     'https://bogotabuccaneerssathletics.digitalsports.com'],
+    ['BigNorthConference',    'bignorthconference.com',  'https://267731.digitalsports.com'],
+    ['SkylandConference',     'skylandconference.com',   'https://boundbrookathletics.digitalsports.com'],
+    ['NJIC',                  'njicschedules.com',       'https://henrybectonwildcatsathletics.digitalsports.com'],
+];
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const FROM = '2026-12-28', TO = '2027-01-31';
-const key = g => [g.date, g.time, g.sport, g.level, g.gender].join(' | ');
-const line = g => `${g.date} ${g.timeLabel || 'no time'}  ${g.gender} ${g.level} ${g.sport} ${g.home === true ? 'vs' : g.home === false ? '@' : ''} ${g.opponent}`;
-
+async function show(label, url, init) {
+    try {
+        const res = await fetch(url, { redirect: 'manual', ...init });
+        const body = await res.text();
+        const h = k => res.headers.get(k) || '';
+        let what = /entityId:\s*'(\d+)'/.test(body) ? `REAL PAGE (entityId ${body.match(/entityId:\s*'(\d+)'/)[1]})` : body.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80);
+        try { const j = JSON.parse(body); if (Array.isArray(j)) what = `JSON with ${j.length} rows`; } catch {}
+        console.log(`RESULT ${label}: status ${res.status}; cf-mitigated "${h('cf-mitigated')}"; ${what}`);
+    } catch (e) { console.log(`RESULT ${label}: ERROR ${e.message}`); }
+}
 (async () => {
     console.log('time: ' + new Date().toISOString());
-    for (const school of schools) {
-        try {
-            if (sent) await sleep(10500);
-            const entity = await ds.discoverEntity(new URL(school.url).origin);
-            await sleep(10500);
-            const live = (await ds.fetchSchool(school, '2026-12-01', '2027-01-31', { pauseMs: 10500, entity }))
-                .filter(g => g.date >= FROM && g.date <= TO);
-            const saved = Object.values((cache.schools[school.name] || { months: {} }).months)
-                .flatMap(m => m.games).filter(g => g.date >= FROM && g.date <= TO);
-            const liveKeys = new Set(live.map(key)), savedKeys = new Set(saved.map(key));
-            const added = live.filter(g => !savedKeys.has(key(g))), gone = saved.filter(g => !liveKeys.has(key(g)));
-            console.log(`RESULT ${school.name}: read OK (entity ${entity.entityId}); ${FROM}..${TO}: live ${live.length} games, saved ${saved.length}; on DigitalSports but not on our site ${added.length}; on our site but no longer on DigitalSports ${gone.length}`);
-            added.slice(0, 4).forEach(g => console.log(`    + ${line(g)}`));
-            gone.slice(0, 4).forEach(g => console.log(`    - ${line(g)}`));
-        } catch (e) { console.log(`RESULT ${school.name}: FAILED ${e.message}`); }
+    for (const [name, site, origin] of tests) {
+        await show(`${ua(name, site)}`, `${origin}/pages/schedule/schedule.php`, { headers: { 'User-Agent': ua(name, site) } });
+        await sleep(10500);
     }
-    console.log(`requests sent: ${sent}`);
+    const origin = 'https://boundbrookathletics.digitalsports.com', U = ua('SkylandConference', 'skylandconference.com');
+    await show(`month of games as ${U}`, `${origin}/pages/schedule/schedule-json.php`, {
+        method: 'POST',
+        headers: { 'User-Agent': U, 'X-Requested-With': 'XMLHttpRequest', 'Referer': `${origin}/pages/schedule/schedule.php`, 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
+        body: new URLSearchParams({ entityId: '2545', entityType: '3', start: String(Math.floor(Date.UTC(2027, 0, 1) / 1000)), end: String(Math.floor(Date.UTC(2027, 0, 31, 23, 59, 59) / 1000)) }).toString(),
+    });
 })();

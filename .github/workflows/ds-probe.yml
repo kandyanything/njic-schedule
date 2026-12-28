@@ -1,21 +1,68 @@
-name: DigitalSports probe (temporary test)
+name: Manual schedule scan (one-off)
 
-# Runs only when this test branch is pushed. Reads nothing into the site and
-# commits nothing. Delete with the branch.
+# One full scan of this site, started by hand. These are the same steps as
+# "Refresh schedule" on main, run against main, with the once-a-day
+# DigitalSports read told to happen now. Runs only when this test branch is
+# pushed, and shares the refresh job's queue so the two never overlap.
 on:
   push:
     branches: ['claude/ds-probe']
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: schedule-refresh
+  cancel-in-progress: false
 
 jobs:
-  probe:
+  refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node .github/ds-probe.js
+
+      - name: Build schedule
+        env:
+          DS_NOW: '1'
+        run: node scripts/build-schedule.js
+
+      - name: Save DigitalSports progress
+        if: always()
+        run: |
+          git config user.name "njic-schedule-bot"
+          git config user.email "njic-schedule-bot@users.noreply.github.com"
+          git add scripts/ds-cache.json
+          if git diff --cached --quiet; then echo "no DigitalSports pass this run"; exit 0; fi
+          git commit -q -m "DigitalSports: daily pass [skip ci]"
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git fetch origin main
+            git rebase --autostash -X theirs origin/main || { git rebase --abort || true; }
+          done
+          exit 1
+
+      - name: Split into per-month files and feeds
+        run: |
+          node scripts/split-schedule.js
+          node scripts/build-feeds.js
+
+      - name: Commit if anything changed
+        run: |
+          git add data/schedule feeds
+          if git diff --cached --quiet; then echo "no change - nothing to publish"; exit 0; fi
+          git commit -m "Schedule refresh $(date -u +%Y-%m-%d_%H:%M)"
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git fetch origin main
+            git rebase -X theirs origin/main || { git rebase --abort || true; }
+          done
+          exit 1
+
+      - name: Flag stale DigitalSports schedules
+        run: node scripts/ds-status.js

@@ -8,8 +8,16 @@
 // error - it silently returns just part of the first month, which is why this
 // walks month by month instead of asking for a year.
 
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 ' +
-           '(KHTML, like Gecko) Chrome/126.0 Safari/537.36';
+// Say who is reading. Until Dec 28 2026 this sent a Chrome browser's name, and
+// DigitalSports' firewall (Cloudflare) answers that name with its "are you a
+// real browser" test, which a script cannot pass: that was the 403 from Dec 21.
+// Measured Dec 28 from GitHub's machines: a reader that names itself got the
+// schedule page and a month of games, the Chrome name got the test. So this
+// site's reader carries the conference's name and this site's address. Whoever
+// runs DigitalSports can see who is reading and allow or refuse it on purpose.
+// One name per site, and it stays the same: never swap it for a browser's
+// name, and never rotate it, if it is ever turned away.
+const UA = 'Mozilla/5.0 (compatible; NJIC-ScheduleBot/1.0; +https://njicschedules.com)';
 
 const LEVELS = { V: 'Varsity', JV: 'Junior Varsity', FR: 'Freshman', F: 'Freshman', MS: 'Middle School' };
 

@@ -109,7 +109,9 @@ function monthsBetween(start, end) {
 // The firewall in front of DigitalSports says why it refused a request: a block
 // code in a header and a line on its block page. "403" alone cannot tell a ban
 // on the servers this runs on from a decision about us, so keep the reason
-// with the error. Nothing here may throw - it only adds detail.
+// with the error. Cloudflare gives each refusal a Ray ID, which lets whoever
+// runs DigitalSports look up the exact rule that fired, so log that too.
+// Nothing here may throw - it only adds detail.
 async function refusal(res) {
     try {
         const head = k => (res.headers.get(k) || '').trim();
@@ -122,9 +124,11 @@ async function refusal(res) {
             .trim();
         const labels = 'Your IP:|URL:|Your Browser:|Block ID:|Block reason:|Time:|Server ID:';
         const field = name => ((text.match(new RegExp(name + ':\\s*(.*?)\\s*(?=' + labels + '|$)', 'i')) || [])[1] || '').trim();
-        const id = head('x-sucuri-block') || field('Block ID');
-        console.log(`  DigitalSports refusal: status ${res.status}; server "${head('server')}"; x-sucuri-id "${head('x-sucuri-id')}"; ` +
-                    `x-sucuri-block "${head('x-sucuri-block')}"; seen as IP "${field('Your IP')}"; page says: ${text.slice(0, 500)}`);
+        const cf = head('cf-mitigated');
+        const id = head('x-sucuri-block') || field('Block ID') || (cf ? `Cloudflare ${cf}` : '');
+        console.log(`  DigitalSports refusal: status ${res.status}; server "${head('server')}"; cf-mitigated "${cf}"; ` +
+                    `cf-ray "${head('cf-ray')}"; x-sucuri-block "${head('x-sucuri-block')}"; seen as IP "${field('Your IP')}"; ` +
+                    `at ${new Date().toISOString()}; page says: ${text.slice(0, 500)}`);
         const why = ([id, field('Block reason')].filter(Boolean).join(': ') || text.slice(0, 120))
             .replace(/\b\d{1,3}(?:\.\d{1,3}){3}\b/g, 'x.x.x.x');
         return why ? ` [${why.slice(0, 200)}]` : '';

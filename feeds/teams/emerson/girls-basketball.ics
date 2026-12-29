@@ -23,7 +23,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ds:2609:7786933@njicathletics
+UID:ds:2609:7649139@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T161500
 DTEND;TZID=America/New_York:20261207T181500
@@ -40,7 +40,7 @@ SUMMARY:Bogota vs Emerson (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2609:7690008@njicathletics
+UID:ds:2609:7787068@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T161500
 DTEND;TZID=America/New_York:20261209T181500
@@ -48,7 +48,7 @@ SUMMARY:Emerson at Bogota (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2609:7787173@njicathletics
+UID:ds:2609:7649172@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T161500
 DTEND;TZID=America/New_York:20261211T181500
@@ -57,7 +57,7 @@ SUMMARY:Emerson at Pascack Valley High School (Varsity Girls Girls Basket
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2609:7693936@njicathletics
+UID:ds:2609:7787328@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T161500
 DTEND;TZID=America/New_York:20261214T181500
@@ -486,7 +486,7 @@ SUMMARY:Emerson vs Park Ridge (Middle School Girls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2789:7789191@njicathletics
+UID:ds:2789:7708457@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T161500
 DTEND;TZID=America/New_York:20270126T181500
@@ -502,7 +502,7 @@ SUMMARY:Emerson at TBD (Middle School Girls Girls Basketball)
 DESCRIPTION:Middle School Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2214@njicathletics
+UID:ds:2609:7448998@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T161500
 DTEND;TZID=America/New_York:20270201T181500
@@ -510,7 +510,7 @@ SUMMARY:Emerson at Hawthorne (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2217@njicathletics
+UID:ds:2609:7708473@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T161500
 DTEND;TZID=America/New_York:20270201T181500
@@ -519,7 +519,15 @@ SUMMARY:Emerson vs Brookside Middle School (Middle School Girls Girls Bas
 DESCRIPTION:Middle School Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2232@njicathletics
+UID:ds:2646:7448998@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T161500
+DTEND;TZID=America/New_York:20270201T181500
+SUMMARY:Hawthorne vs Emerson (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7448999@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T174500
 DTEND;TZID=America/New_York:20270201T194500
@@ -527,7 +535,15 @@ SUMMARY:Emerson at Hawthorne (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2267@njicathletics
+UID:ds:2646:7448999@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T174500
+DTEND;TZID=America/New_York:20270201T194500
+SUMMARY:Hawthorne vs Emerson (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7449000@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T161500
 DTEND;TZID=America/New_York:20270203T181500
@@ -535,7 +551,15 @@ SUMMARY:Emerson at Manchester Regional (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2284@njicathletics
+UID:ds:2710:7449000@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270203T161500
+DTEND;TZID=America/New_York:20270203T181500
+SUMMARY:Manchester Regional vs Emerson (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7449001@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T174500
 DTEND;TZID=America/New_York:20270203T194500
@@ -544,7 +568,16 @@ SUMMARY:Emerson at Manchester Regional (Junior Varsity Girls Girls Basket
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2300@njicathletics
+UID:ds:2710:7449001@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270203T174500
+DTEND;TZID=America/New_York:20270203T194500
+SUMMARY:Manchester Regional vs Emerson (Junior Varsity Girls Girls Basket
+ ball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7439297@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T161500
 DTEND;TZID=America/New_York:20270204T181500
@@ -552,7 +585,7 @@ SUMMARY:Emerson vs Fair Lawn (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2416@njicathletics
+UID:ds:2609:7439382@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270213T100000
 DTEND;TZID=America/New_York:20270213T120000
@@ -561,7 +594,7 @@ SUMMARY:Emerson at Indian Hills High School (Varsity Girls Girls Basketba
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2418@njicathletics
+UID:ds:2609:7649295@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270213T113000
 DTEND;TZID=America/New_York:20270213T133000
@@ -570,7 +603,7 @@ SUMMARY:Emerson at Indian Hills High School (Junior Varsity Girls Girls B
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2427@njicathletics
+UID:ds:2609:7439389@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270217T160000
 DTEND;TZID=America/New_York:20270217T180000
@@ -578,11 +611,27 @@ SUMMARY:Emerson at Park Ridge (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2448@njicathletics
+UID:ds:2789:7439389@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270217T160000
+DTEND;TZID=America/New_York:20270217T180000
+SUMMARY:Park Ridge vs Emerson (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7649130@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270219T163000
 DTEND;TZID=America/New_York:20270219T183000
 SUMMARY:Emerson vs Hawthorne Christian (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2645:7649130@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270219T163000
+DTEND;TZID=America/New_York:20270219T183000
+SUMMARY:Hawthorne Christian at Emerson (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
 END:VEVENT
 END:VCALENDAR

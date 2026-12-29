@@ -343,3 +343,15 @@ select.filter { padding-right: 30px; appearance: none; cursor: pointer;
 .sub-sect--rss { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-top: 16px; }
 .sub-sect--rss .sub-h3 { font-size: 1rem; margin-bottom: 8px; }
 @media (max-width: 560px) { .view-toggle { grid-template-columns: 1fr; gap: 8px; } }
+
+/* ---------- plain text pages (privacy) ---------- */
+.doc-head { padding: 40px 22px 44px; }
+.doc-head h1 { font-family: var(--disp); font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1; margin: 0 0 10px; text-transform: uppercase; }
+.doc-head p { font-size: 1.05rem; color: #cdd8ec; margin: 0; }
+.doc { padding-top: 30px; padding-bottom: 50px; }
+.doc section { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 22px 26px; margin-bottom: 18px; scroll-margin-top: 84px; }
+.doc h2 { font-family: var(--disp); font-weight: 700; font-size: 1.5rem; line-height: 1.1; color: var(--navy); text-transform: uppercase; margin: 0 0 10px; }
+.doc p { max-width: 72ch; margin: 0 0 12px; }
+.doc p:last-child, .doc p:empty { margin-bottom: 0; }
+.doc ul { max-width: 72ch; margin: 0 0 12px; padding-left: 22px; }
+.doc li { margin-bottom: 6px; }

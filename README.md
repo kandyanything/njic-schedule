@@ -23,6 +23,13 @@ Then open http://localhost:9400.
 result. (Node built-ins only — no `npm install`.) The repo's **Settings →
 Actions → General → Workflow permissions** must be **"Read and write."**
 
+## Visitor statistics
+Google Analytics is loaded by `js/analytics.js`; the measurement ID lives only in that file.
+- Only visits to njicschedules.com are counted; previews and local copies are not.
+- Google's advertising features are switched off, and `privacy.html` says so. Change one and update the other.
+- To count a sponsor's views and clicks, add `data-sponsor="Name"` and `data-sponsor-slot="top"` (where it sits) to the sponsor's link.
+- To leave your own visits out, use the button on `privacy.html` once in each browser you use.
+
 ## Deploy
 **Cloudflare Pages** — connect this repo, no build command, output directory `/`.
 Cloudflare doesn't meter per-deploy, so the every-3-hours commits are free.

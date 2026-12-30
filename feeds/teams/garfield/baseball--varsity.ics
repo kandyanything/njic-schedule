@@ -23,7 +23,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pub:2470@njicathletics
+UID:ds:2723:7588245@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270315T161500
 DTEND;TZID=America/New_York:20270315T181500
@@ -31,7 +31,15 @@ SUMMARY:Elmwood Park vs Garfield (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2483@njicathletics
+UID:ds:2621:7588245@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270315T161500
+DTEND;TZID=America/New_York:20270315T181500
+SUMMARY:Garfield at Elmwood Park (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2648:7588248@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270318T161500
 DTEND;TZID=America/New_York:20270318T181500
@@ -39,7 +47,15 @@ SUMMARY:Becton at Garfield (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2509@njicathletics
+UID:ds:2621:7588248@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T161500
+DTEND;TZID=America/New_York:20270318T181500
+SUMMARY:Garfield vs Becton (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2621:7588250@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270322T161500
 DTEND;TZID=America/New_York:20270322T181500
@@ -47,7 +63,7 @@ SUMMARY:Garfield at Manchester Regional (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2531@njicathletics
+UID:ds:2621:7695965@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T161500
 DTEND;TZID=America/New_York:20270325T181500
@@ -55,7 +71,7 @@ SUMMARY:Garfield vs Saddle Brook (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2558@njicathletics
+UID:ds:2621:7553260@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T161500
 DTEND;TZID=America/New_York:20270330T181500
@@ -111,7 +127,7 @@ SUMMARY:Garfield at Saddle Brook (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2732@njicathletics
+UID:ds:2648:7588275@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270417T101200
 DTEND;TZID=America/New_York:20270417T121200

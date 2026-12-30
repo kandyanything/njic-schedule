@@ -23,7 +23,7 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pub:2532@njicathletics
+UID:ds:2621:7824187@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T161500
 DTEND;TZID=America/New_York:20270325T181500
@@ -31,12 +31,20 @@ SUMMARY:Garfield at Saddle Brook (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2572@njicathletics
+UID:ds:2723:7741927@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270331T161500
 DTEND;TZID=America/New_York:20270331T181500
 SUMMARY:Elmwood Park vs Garfield (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2621:7741927@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270331T161500
+DTEND;TZID=America/New_York:20270331T181500
+SUMMARY:Garfield at Elmwood Park (Junior Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:pub:2717@njicathletics

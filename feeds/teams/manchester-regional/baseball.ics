@@ -23,7 +23,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pub:2485@njicathletics
+UID:ds:2710:7608528@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270315T160000
+DTEND;TZID=America/New_York:20270315T180000
+SUMMARY:Manchester Regional at Hawthorne Christian (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2710:7608556@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270317T160000
+DTEND;TZID=America/New_York:20270317T180000
+SUMMARY:Manchester Regional vs Paterson Arts (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2723:7682095@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270318T161500
 DTEND;TZID=America/New_York:20270318T181500
@@ -31,7 +47,24 @@ SUMMARY:Elmwood Park at Manchester Regional (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2509@njicathletics
+UID:ds:2710:7682095@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T161500
+DTEND;TZID=America/New_York:20270318T181500
+SUMMARY:Manchester Regional vs Elmwood Park (Junior Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2710:7764175@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270319T161500
+DTEND;TZID=America/New_York:20270319T181500
+SUMMARY:Manchester Regional at John F Kennedy High School (Varsity Boys B
+ aseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2621:7588250@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270322T161500
 DTEND;TZID=America/New_York:20270322T181500
@@ -39,12 +72,28 @@ SUMMARY:Garfield at Manchester Regional (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2556@njicathletics
+UID:ds:2710:7608542@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T160000
+DTEND;TZID=America/New_York:20270325T180000
+SUMMARY:Manchester Regional vs Park Ridge (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2723:7707578@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T161500
 DTEND;TZID=America/New_York:20270330T181500
 SUMMARY:Elmwood Park at Manchester Regional (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2710:7707578@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T161500
+DTEND;TZID=America/New_York:20270330T181500
+SUMMARY:Manchester Regional vs Elmwood Park (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:pub:2587@njicathletics

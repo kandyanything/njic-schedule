@@ -2287,7 +2287,7 @@ SUMMARY:Hawthorne at Emerson (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2609:7743929@njicathletics
+UID:ds:2609:7788185@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
@@ -2343,7 +2343,7 @@ SUMMARY:Pompton Lakes vs Emerson (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2609:7788230@njicathletics
+UID:ds:2609:7448986@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T161500
 DTEND;TZID=America/New_York:20270108T181500
@@ -2359,7 +2359,7 @@ SUMMARY:Manchester Regional at Emerson (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2554:7448966@njicathletics
+UID:ds:2554:7788256@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T173000
 DTEND;TZID=America/New_York:20270108T193000
@@ -2367,7 +2367,7 @@ SUMMARY:Butler vs Emerson (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2609:7448966@njicathletics
+UID:ds:2609:7788256@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T173000
 DTEND;TZID=America/New_York:20270108T193000
@@ -2903,15 +2903,7 @@ SUMMARY:Emerson at Emerson (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2789:7784744@njicathletics
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270123T090000
-DTEND;TZID=America/New_York:20270123T110000
-SUMMARY:Park Ridge at Emerson (Varsity Girls Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:ds:2789:7767398@njicathletics
+UID:ds:2789:7784746@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T110000
@@ -2925,6 +2917,14 @@ DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T110000
 SUMMARY:Park Ridge at Emerson (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2789:7784743@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T110000
+SUMMARY:Park Ridge at Emerson (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:ds:2609:7789090@njicathletics
@@ -3000,7 +3000,7 @@ SUMMARY:Park Ridge vs Emerson (Middle School Boys Boys Basketball)
 DESCRIPTION:Middle School Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:ds:2609:7789203@njicathletics
+UID:ds:2609:7771919@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T173000
 DTEND;TZID=America/New_York:20270126T193000
@@ -3736,7 +3736,7 @@ SUMMARY:New Milford vs Emerson (Varsity Boys Boys Track and Field)
 DESCRIPTION:Varsity Boys Boys Track and Field - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2584@njicathletics
+UID:ds:2609:7537188@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T160000
 DTEND;TZID=America/New_York:20270401T180000
@@ -3744,7 +3744,7 @@ SUMMARY:Emerson at Pompton Lakes (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2585@njicathletics
+UID:ds:2609:7537190@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T160000
 DTEND;TZID=America/New_York:20270401T180000
@@ -3752,7 +3752,23 @@ SUMMARY:Emerson vs Pompton Lakes (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2588@njicathletics
+UID:ds:2815:7537188@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T160000
+DTEND;TZID=America/New_York:20270401T180000
+SUMMARY:Pompton Lakes vs Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2815:7537190@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T160000
+DTEND;TZID=America/New_York:20270401T180000
+SUMMARY:Pompton Lakes at Emerson (Junior Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7867487@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T163000
 DTEND;TZID=America/New_York:20270401T183000
@@ -3761,7 +3777,7 @@ SUMMARY:Emerson at High Point Regional High School (Varsity Girls Girls L
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2599@njicathletics
+UID:ds:2609:7609217@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270403T100000
 DTEND;TZID=America/New_York:20270403T120000
@@ -3769,7 +3785,7 @@ SUMMARY:Emerson at Clifton High School (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2603@njicathletics
+UID:ds:2609:7577905@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270403T110000
 DTEND;TZID=America/New_York:20270403T130000
@@ -3777,7 +3793,7 @@ SUMMARY:Emerson vs Hackensack High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2605@njicathletics
+UID:ds:2609:7790622@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270403T113000
 DTEND;TZID=America/New_York:20270403T133000
@@ -3786,7 +3802,7 @@ SUMMARY:Emerson at Clifton High School (Junior Varsity Girls Girls Lacros
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2609@njicathletics
+UID:ds:2609:7575439@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270405T160000
 DTEND;TZID=America/New_York:20270405T180000
@@ -3794,7 +3810,15 @@ SUMMARY:Emerson vs Pompton Lakes (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2616@njicathletics
+UID:ds:2815:7575439@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T160000
+DTEND;TZID=America/New_York:20270405T180000
+SUMMARY:Pompton Lakes at Emerson (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7867493@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270405T161500
 DTEND;TZID=America/New_York:20270405T181500
@@ -3803,7 +3827,7 @@ SUMMARY:Emerson vs Union Catholic Regional High School (Varsity Girls Gir
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2618@njicathletics
+UID:ds:2609:7564739@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T160000
 DTEND;TZID=America/New_York:20270406T180000
@@ -3811,7 +3835,7 @@ SUMMARY:Emerson at Waldwick (Varsity Boys Boys Track and Field)
 DESCRIPTION:Varsity Boys Boys Track and Field - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2619@njicathletics
+UID:ds:2609:7564796@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T160000
 DTEND;TZID=America/New_York:20270406T180000
@@ -3819,7 +3843,23 @@ SUMMARY:Emerson at Waldwick (Varsity Girls Girls Track and Field)
 DESCRIPTION:Varsity Girls Girls Track and Field - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2624@njicathletics
+UID:ds:2916:7564739@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T160000
+DTEND;TZID=America/New_York:20270406T180000
+SUMMARY:Waldwick vs Emerson (Varsity Boys Boys Track and Field)
+DESCRIPTION:Varsity Boys Boys Track and Field - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2916:7564796@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T160000
+DTEND;TZID=America/New_York:20270406T180000
+SUMMARY:Waldwick vs Emerson (Varsity Girls Girls Track and Field)
+DESCRIPTION:Varsity Girls Girls Track and Field - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7858116@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T161500
 DTEND;TZID=America/New_York:20270406T181500
@@ -3827,7 +3867,7 @@ SUMMARY:Emerson vs Tenafly High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2625@njicathletics
+UID:ds:2609:7858117@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T161500
 DTEND;TZID=America/New_York:20270406T181500
@@ -3835,7 +3875,7 @@ SUMMARY:Emerson at Tenafly High School (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2635@njicathletics
+UID:ds:2609:7844825@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270407T160000
 DTEND;TZID=America/New_York:20270407T180000
@@ -3843,7 +3883,15 @@ SUMMARY:Emerson vs Wallington (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2639@njicathletics
+UID:ds:2918:7844825@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270407T160000
+DTEND;TZID=America/New_York:20270407T180000
+SUMMARY:Wallington at Emerson (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2602:7572864@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270407T161500
 DTEND;TZID=America/New_York:20270407T181500
@@ -3851,7 +3899,15 @@ SUMMARY:Eastern Christian at Emerson (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2659@njicathletics
+UID:ds:2609:7572864@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270407T161500
+DTEND;TZID=America/New_York:20270407T181500
+SUMMARY:Emerson vs Eastern Christian (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7732600@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270409T161500
 DTEND;TZID=America/New_York:20270409T181500
@@ -3859,7 +3915,7 @@ SUMMARY:Emerson at Paramus High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2660@njicathletics
+UID:ds:2609:7834201@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270409T161500
 DTEND;TZID=America/New_York:20270409T181500
@@ -3867,7 +3923,15 @@ SUMMARY:Emerson vs Lyndhurst (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2665@njicathletics
+UID:ds:2703:7834201@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270409T161500
+DTEND;TZID=America/New_York:20270409T181500
+SUMMARY:Lyndhurst at Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7539674@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270410T100000
 DTEND;TZID=America/New_York:20270410T120000
@@ -3875,7 +3939,7 @@ SUMMARY:Emerson vs Leonia (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2666@njicathletics
+UID:ds:2609:7539755@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270410T100000
 DTEND;TZID=America/New_York:20270410T120000
@@ -3883,7 +3947,23 @@ SUMMARY:Emerson at Leonia (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2674@njicathletics
+UID:ds:2695:7539674@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270410T100000
+DTEND;TZID=America/New_York:20270410T120000
+SUMMARY:Leonia at Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2695:7539755@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270410T100000
+DTEND;TZID=America/New_York:20270410T120000
+SUMMARY:Leonia vs Emerson (Junior Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7760515@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T160000
 DTEND;TZID=America/New_York:20270412T180000
@@ -3891,7 +3971,15 @@ SUMMARY:Emerson at Lodi (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2684@njicathletics
+UID:ds:2700:7760515@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T160000
+DTEND;TZID=America/New_York:20270412T180000
+SUMMARY:Lodi vs Emerson (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7609276@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T161500
 DTEND;TZID=America/New_York:20270412T181500
@@ -3899,7 +3987,7 @@ SUMMARY:Emerson at Wayne Valley High School (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2685@njicathletics
+UID:ds:2609:7709498@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270412T161500
 DTEND;TZID=America/New_York:20270412T181500
@@ -3907,7 +3995,15 @@ SUMMARY:Emerson vs Wood-Ridge (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2701@njicathletics
+UID:ds:2948:7709498@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T161500
+DTEND;TZID=America/New_York:20270412T181500
+SUMMARY:Wood-Ridge at Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7826687@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270414T160000
 DTEND;TZID=America/New_York:20270414T180000
@@ -3915,7 +4011,15 @@ SUMMARY:Emerson vs Wood-Ridge (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2707@njicathletics
+UID:ds:2948:7826687@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270414T160000
+DTEND;TZID=America/New_York:20270414T180000
+SUMMARY:Wood-Ridge at Emerson (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7709511@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270414T161500
 DTEND;TZID=America/New_York:20270414T181500
@@ -3923,7 +4027,23 @@ SUMMARY:Emerson at Wood-Ridge (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2729@njicathletics
+UID:ds:2948:7709511@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270414T161500
+DTEND;TZID=America/New_York:20270414T181500
+SUMMARY:Wood-Ridge vs Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2598:7609282@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T161500
+DTEND;TZID=America/New_York:20270416T181500
+SUMMARY:Dwight-Englewood vs Emerson (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7609282@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270416T161500
 DTEND;TZID=America/New_York:20270416T181500
@@ -3931,7 +4051,7 @@ SUMMARY:Emerson at Dwight-Englewood (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2730@njicathletics
+UID:ds:2609:7774323@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270416T161500
 DTEND;TZID=America/New_York:20270416T181500
@@ -3939,7 +4059,23 @@ SUMMARY:Emerson at Park Ridge (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2731@njicathletics
+UID:ds:2789:7774323@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T161500
+DTEND;TZID=America/New_York:20270416T181500
+SUMMARY:Park Ridge vs Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2598:7790932@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270416T174500
+DTEND;TZID=America/New_York:20270416T194500
+SUMMARY:Dwight-Englewood vs Emerson (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7790932@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270416T174500
 DTEND;TZID=America/New_York:20270416T194500
@@ -3947,7 +4083,7 @@ SUMMARY:Emerson at Dwight-Englewood (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2735@njicathletics
+UID:ds:2609:7609362@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270417T161500
 DTEND;TZID=America/New_York:20270417T181500
@@ -3955,7 +4091,7 @@ SUMMARY:Emerson at TBD (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2736@njicathletics
+UID:ds:2609:7790955@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270417T174500
 DTEND;TZID=America/New_York:20270417T194500
@@ -3963,7 +4099,23 @@ SUMMARY:Emerson at TBD (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2750@njicathletics
+UID:ds:2582:7564717@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270419T161500
+DTEND;TZID=America/New_York:20270419T181500
+SUMMARY:Cresskill at Emerson (Varsity Coed Coed Track and Field)
+DESCRIPTION:Varsity Coed Coed Track and Field - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2598:7564717@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270419T161500
+DTEND;TZID=America/New_York:20270419T181500
+SUMMARY:Dwight-Englewood at Emerson (Varsity Girls Girls Track and Field)
+DESCRIPTION:Varsity Girls Girls Track and Field - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7564717@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270419T161500
 DTEND;TZID=America/New_York:20270419T181500
@@ -3971,7 +4123,7 @@ SUMMARY:Emerson vs Cresskill (Varsity Boys Boys Track and Field)
 DESCRIPTION:Varsity Boys Boys Track and Field - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2751@njicathletics
+UID:ds:2609:7609307@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270419T161500
 DTEND;TZID=America/New_York:20270419T181500
@@ -3980,7 +4132,7 @@ SUMMARY:Emerson at Paramus Catholic High School (Varsity Girls Girls Lacr
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2752@njicathletics
+UID:ds:2609:7822422@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270419T161500
 DTEND;TZID=America/New_York:20270419T181500
@@ -3988,7 +4140,15 @@ SUMMARY:Emerson at Park Ridge (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2761@njicathletics
+UID:ds:2789:7822422@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270419T161500
+DTEND;TZID=America/New_York:20270419T181500
+SUMMARY:Park Ridge vs Emerson (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7667048@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270420T161500
 DTEND;TZID=America/New_York:20270420T181500
@@ -3997,7 +4157,7 @@ SUMMARY:Emerson at Passaic County Technical Institute (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2763@njicathletics
+UID:ds:2609:7667049@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270420T174500
 DTEND;TZID=America/New_York:20270420T194500
@@ -4006,7 +4166,7 @@ SUMMARY:Emerson at Passaic County Technical Institute (Junior Varsity Boy
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2775@njicathletics
+UID:ds:2609:7555588@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270421T161500
 DTEND;TZID=America/New_York:20270421T181500
@@ -4014,7 +4174,7 @@ SUMMARY:Emerson vs Pompton Lakes (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2776@njicathletics
+UID:ds:2609:7555589@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270421T161500
 DTEND;TZID=America/New_York:20270421T181500
@@ -4022,7 +4182,23 @@ SUMMARY:Emerson at Pompton Lakes (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2785@njicathletics
+UID:ds:2815:7555588@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270421T161500
+DTEND;TZID=America/New_York:20270421T181500
+SUMMARY:Pompton Lakes at Emerson (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2815:7555589@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270421T161500
+DTEND;TZID=America/New_York:20270421T181500
+SUMMARY:Pompton Lakes vs Emerson (Junior Varsity Girls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7575449@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270422T160000
 DTEND;TZID=America/New_York:20270422T180000
@@ -4030,7 +4206,15 @@ SUMMARY:Emerson at Pompton Lakes (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2790@njicathletics
+UID:ds:2815:7575449@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T160000
+DTEND;TZID=America/New_York:20270422T180000
+SUMMARY:Pompton Lakes vs Emerson (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7841309@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270422T161500
 DTEND;TZID=America/New_York:20270422T181500
@@ -4038,7 +4222,15 @@ SUMMARY:Emerson vs Glen Rock (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2800@njicathletics
+UID:ds:2626:7841309@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T161500
+DTEND;TZID=America/New_York:20270422T181500
+SUMMARY:Glen Rock at Emerson (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7609310@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270423T161500
 DTEND;TZID=America/New_York:20270423T181500
@@ -4047,7 +4239,7 @@ SUMMARY:Emerson vs Pascack Hills High School (Varsity Girls Girls Lacross
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2803@njicathletics
+UID:ds:2609:7791112@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270423T174500
 DTEND;TZID=America/New_York:20270423T194500
@@ -4056,7 +4248,7 @@ SUMMARY:Emerson vs Pascack Hills High School (Junior Varsity Girls Girls
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2807@njicathletics
+UID:ds:2609:7849848@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270424T100000
 DTEND;TZID=America/New_York:20270424T120000
@@ -4064,7 +4256,15 @@ SUMMARY:Emerson at Waldwick (Varsity Boys Boys Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2809@njicathletics
+UID:ds:2916:7849848@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T100000
+DTEND;TZID=America/New_York:20270424T120000
+SUMMARY:Waldwick vs Emerson (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7837378@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270424T140000
 DTEND;TZID=America/New_York:20270424T160000
@@ -4072,15 +4272,31 @@ SUMMARY:Emerson at Paramus High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2810@njicathletics
+UID:ds:2609:7734200@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270424T154500
 DTEND;TZID=America/New_York:20270424T174500
-SUMMARY:Emerson at TBD (Varsity Girls Softball)
+SUMMARY:Emerson at Emerson (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2817@njicathletics
+UID:ds:2789:7734200@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270424T154500
+DTEND;TZID=America/New_York:20270424T174500
+SUMMARY:Park Ridge at Emerson (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2582:7564721@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270426T161500
+DTEND;TZID=America/New_York:20270426T181500
+SUMMARY:Cresskill at Emerson (Varsity Coed Coed Track and Field)
+DESCRIPTION:Varsity Coed Coed Track and Field - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2602:7572901@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270426T161500
 DTEND;TZID=America/New_York:20270426T181500
@@ -4088,7 +4304,7 @@ SUMMARY:Eastern Christian vs Emerson (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2819@njicathletics
+UID:ds:2609:7564721@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270426T161500
 DTEND;TZID=America/New_York:20270426T181500
@@ -4096,7 +4312,15 @@ SUMMARY:Emerson vs Cresskill (Varsity Boys Boys Track and Field)
 DESCRIPTION:Varsity Boys Boys Track and Field - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2826@njicathletics
+UID:ds:2609:7572901@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270426T161500
+DTEND;TZID=America/New_York:20270426T181500
+SUMMARY:Emerson at Eastern Christian (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2723:7742262@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T160000
 DTEND;TZID=America/New_York:20270427T180000
@@ -4104,7 +4328,7 @@ SUMMARY:Elmwood Park at Emerson (Varsity Coed Coed Track and Field)
 DESCRIPTION:Varsity Coed Coed Track and Field - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2828@njicathletics
+UID:ds:2609:7567973@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T160000
 DTEND;TZID=America/New_York:20270427T180000
@@ -4112,7 +4336,7 @@ SUMMARY:Emerson vs Palisades Park (Varsity Girls Girls Track and Field)
 DESCRIPTION:Varsity Girls Girls Track and Field - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2829@njicathletics
+UID:ds:2609:7567982@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T160000
 DTEND;TZID=America/New_York:20270427T180000
@@ -4120,7 +4344,7 @@ SUMMARY:Emerson vs Palisades Park (Varsity Boys Boys Track and Field)
 DESCRIPTION:Varsity Boys Boys Track and Field - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2830@njicathletics
+UID:ds:2609:7643628@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T160000
 DTEND;TZID=America/New_York:20270427T180000
@@ -4128,7 +4352,7 @@ SUMMARY:Emerson vs Saddle Brook (Varsity Boys Boys Track and Field)
 DESCRIPTION:Varsity Boys Boys Track and Field - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2831@njicathletics
+UID:ds:2609:7742262@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270427T160000
 DTEND;TZID=America/New_York:20270427T180000
@@ -4136,7 +4360,31 @@ SUMMARY:Emerson vs Elmwood Park (Varsity Boys Boys Track and Field)
 DESCRIPTION:Varsity Boys Boys Track and Field - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2837@njicathletics
+UID:ds:2785:7567973@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T160000
+DTEND;TZID=America/New_York:20270427T180000
+SUMMARY:Palisades Park at Emerson (Varsity Girls Girls Track and Field)
+DESCRIPTION:Varsity Girls Girls Track and Field - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2785:7567982@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T160000
+DTEND;TZID=America/New_York:20270427T180000
+SUMMARY:Palisades Park at Emerson (Varsity Boys Boys Track and Field)
+DESCRIPTION:Varsity Boys Boys Track and Field - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2843:7643628@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270427T160000
+DTEND;TZID=America/New_York:20270427T180000
+SUMMARY:Saddle Brook at Emerson (Varsity Coed Coed Track and Field)
+DESCRIPTION:Varsity Coed Coed Track and Field - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7844846@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T160000
 DTEND;TZID=America/New_York:20270428T180000
@@ -4144,7 +4392,7 @@ SUMMARY:Emerson vs TBD (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2838@njicathletics
+UID:ds:2609:7844845@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T160000
 DTEND;TZID=America/New_York:20270428T180000
@@ -4152,7 +4400,15 @@ SUMMARY:Emerson at Wallington (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2844@njicathletics
+UID:ds:2918:7844845@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T160000
+DTEND;TZID=America/New_York:20270428T180000
+SUMMARY:Wallington vs Emerson (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7609313@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T161500
 DTEND;TZID=America/New_York:20270428T181500
@@ -4160,7 +4416,23 @@ SUMMARY:Emerson at Pompton Lakes (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2845@njicathletics
+UID:ds:2815:7609313@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T161500
+DTEND;TZID=America/New_York:20270428T181500
+SUMMARY:Pompton Lakes vs Emerson (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2815:7791213@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T161500
+DTEND;TZID=America/New_York:20270428T181500
+SUMMARY:Pompton Lakes vs Emerson (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7791220@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T174500
 DTEND;TZID=America/New_York:20270428T194500
@@ -4168,7 +4440,15 @@ SUMMARY:Emerson at Pompton Lakes (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2846@njicathletics
+UID:ds:2815:7791220@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T174500
+DTEND;TZID=America/New_York:20270428T194500
+SUMMARY:Pompton Lakes vs Emerson (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7605296@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T180000
 DTEND;TZID=America/New_York:20270428T200000
@@ -4176,7 +4456,15 @@ SUMMARY:Emerson vs Pompton Lakes (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2857@njicathletics
+UID:ds:2815:7605296@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T180000
+DTEND;TZID=America/New_York:20270428T200000
+SUMMARY:Pompton Lakes at Emerson (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7537405@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270429T161500
 DTEND;TZID=America/New_York:20270429T181500
@@ -4184,7 +4472,15 @@ SUMMARY:Emerson at New Milford (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2866@njicathletics
+UID:ds:2758:7537405@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270429T161500
+DTEND;TZID=America/New_York:20270429T181500
+SUMMARY:New Milford vs Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7760589@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270430T160000
 DTEND;TZID=America/New_York:20270430T180000
@@ -4192,7 +4488,15 @@ SUMMARY:Emerson vs Lodi (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2870@njicathletics
+UID:ds:2700:7760589@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270430T160000
+DTEND;TZID=America/New_York:20270430T180000
+SUMMARY:Lodi at Emerson (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7609320@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270430T161500
 DTEND;TZID=America/New_York:20270430T181500
@@ -4200,7 +4504,7 @@ SUMMARY:Emerson vs West Milford High School (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2875@njicathletics
+UID:ds:2609:7791276@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270430T174500
 DTEND;TZID=America/New_York:20270430T194500
@@ -4209,7 +4513,7 @@ SUMMARY:Emerson vs West Milford High School (Junior Varsity Girls Girls L
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2880@njicathletics
+UID:ds:2609:7743426@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270501T120000
 DTEND;TZID=America/New_York:20270501T140000
@@ -4218,7 +4522,7 @@ SUMMARY:Emerson at DePaul Catholic High School (Varsity Boys Boys Lacross
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2896@njicathletics
+UID:ds:2609:7537415@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T161500
 DTEND;TZID=America/New_York:20270503T181500
@@ -4226,7 +4530,7 @@ SUMMARY:Emerson vs New Milford (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2897@njicathletics
+UID:ds:2609:7609335@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T161500
 DTEND;TZID=America/New_York:20270503T181500
@@ -4235,7 +4539,7 @@ SUMMARY:Emerson vs Passaic County Technical Institute (Varsity Girls Girl
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2899@njicathletics
+UID:ds:2609:7791421@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T174500
 DTEND;TZID=America/New_York:20270503T194500
@@ -4244,7 +4548,7 @@ SUMMARY:Emerson vs Passaic County Technical Institute (Junior Varsity Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2907@njicathletics
+UID:ds:2609:7827030@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T160000
 DTEND;TZID=America/New_York:20270505T180000
@@ -4252,7 +4556,15 @@ SUMMARY:Emerson at Wood-Ridge (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2917@njicathletics
+UID:ds:2582:7538356@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T161500
+DTEND;TZID=America/New_York:20270505T181500
+SUMMARY:Cresskill vs Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7538356@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T161500
 DTEND;TZID=America/New_York:20270505T181500
@@ -4260,7 +4572,7 @@ SUMMARY:Emerson at Cresskill (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2918@njicathletics
+UID:ds:2609:7609338@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T161500
 DTEND;TZID=America/New_York:20270505T181500
@@ -4268,7 +4580,7 @@ SUMMARY:Emerson vs Indian Hills High School (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2920@njicathletics
+UID:ds:2609:7791468@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T174500
 DTEND;TZID=America/New_York:20270505T194500
@@ -4277,7 +4589,15 @@ SUMMARY:Emerson vs Indian Hills High School (Junior Varsity Girls Girls L
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2977@njicathletics
+UID:ds:2609:7874395@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270511T163000
+DTEND;TZID=America/New_York:20270511T183000
+SUMMARY:Emerson at Mahwah High School (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2554:7563220@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270517T163000
 DTEND;TZID=America/New_York:20270517T183000
@@ -4285,7 +4605,23 @@ SUMMARY:Butler vs Emerson (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2984@njicathletics
+UID:ds:2609:7563220@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270517T163000
+DTEND;TZID=America/New_York:20270517T183000
+SUMMARY:Emerson at Butler (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2582:7538347@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T161500
+DTEND;TZID=America/New_York:20270518T181500
+SUMMARY:Cresskill at Emerson (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7538347@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T161500
 DTEND;TZID=America/New_York:20270518T181500
@@ -4293,7 +4629,7 @@ SUMMARY:Emerson vs Cresskill (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2985@njicathletics
+UID:ds:2609:7609341@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T161500
 DTEND;TZID=America/New_York:20270518T181500
@@ -4301,7 +4637,7 @@ SUMMARY:Emerson vs Saddle Brook (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2986@njicathletics
+UID:ds:2609:7822515@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T161500
 DTEND;TZID=America/New_York:20270518T181500
@@ -4309,7 +4645,7 @@ SUMMARY:Emerson vs Park Ridge (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2988@njicathletics
+UID:ds:2609:7791629@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T174500
 DTEND;TZID=America/New_York:20270518T194500
@@ -4317,7 +4653,7 @@ SUMMARY:Emerson vs Saddle Brook (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2995@njicathletics
+UID:ds:2609:7852443@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270520T161500
 DTEND;TZID=America/New_York:20270520T181500
@@ -4325,7 +4661,7 @@ SUMMARY:Emerson at Dumont High School (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2998@njicathletics
+UID:ds:2609:7609343@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270521T161500
 DTEND;TZID=America/New_York:20270521T181500
@@ -4334,7 +4670,7 @@ SUMMARY:Emerson at Westwood Regional Senior High School (Varsity Girls Gi
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:2999@njicathletics
+UID:ds:2609:7791664@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270521T174500
 DTEND;TZID=America/New_York:20270521T194500
@@ -4343,11 +4679,19 @@ SUMMARY:Emerson at Westwood Regional Senior High School (Junior Varsity G
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:pub:3001@njicathletics
+UID:ds:2723:7741895@njicathletics
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270522T110000
 DTEND;TZID=America/New_York:20270522T130000
 SUMMARY:Elmwood Park at Emerson (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:ds:2609:7741895@njicathletics
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270522T110000
+DTEND;TZID=America/New_York:20270522T130000
+SUMMARY:Emerson vs Elmwood Park (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 11:00 AM
 END:VEVENT
 END:VCALENDAR
